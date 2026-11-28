@@ -1,0 +1,6 @@
+"participant","mean_RT_ms_random","mean_RT_ms_sequential","difference_random_minus_seq","accuracy_pct_random","accuracy_pct_sequential"
+"p1",659.1,515.9,143.2,99,99
+"p2",591.3,421.6,169.7,99,99
+"p3",565.2,435.3,130,97,96
+"p4",603.2,575.3,27.9,97,98
+"p5",597.5,364.6,232.9,93,99
