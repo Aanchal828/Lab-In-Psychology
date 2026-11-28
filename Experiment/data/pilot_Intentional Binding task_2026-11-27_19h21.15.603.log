@@ -1,0 +1,98 @@
+13.9332 	DEBUG 	Fullscreen settings ignored as running in pilot mode.
+13.9347 	INFO 	Loaded monitor calibration from ['2026_10_02 19:59']
+14.4370 	INFO 	Using renderer 'Intel(R) Iris(R) Xe Graphics' for graphics
+14.4370 	INFO 	OpenGL version supported by driver is 4..
+14.5532 	EXP 	Created window1 = Window(allowGUI=False, allowStencil=True, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x00000254000729D0>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000025400071F50>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=False, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x00000254001D7A10>, multiSample=False, name='window1', numSamples=2, pos=[np.float64(560.0), np.float64(240.0)], screen=0, size=array([800, 600]), stencilBits=8, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+14.5533 	EXP 	window1: backgroundImage = ''
+14.5534 	EXP 	window1: backgroundFit = 'none'
+14.6032 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+14.6252 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+14.6384 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+14.6521 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+14.6696 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+14.6901 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+14.7076 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+14.7208 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+14.7333 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+14.7469 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+14.7602 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+14.7723 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+14.7860 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+14.8019 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+14.8139 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+14.8263 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+14.8412 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+14.8589 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+14.8809 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+14.9063 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+14.9238 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+14.9249 	DEBUG 	Uploading Texture Font fontname to graphics card
+14.9728 	DEBUG 	Upload of Texture Font fontname complete
+14.9911 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+15.0029 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+15.0153 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+15.0156 	DEBUG 	Uploading Texture Font fontname to graphics card
+15.0245 	DEBUG 	Upload of Texture Font fontname complete
+15.0266 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+15.0266 	EXP 	window1: recordFrameIntervals = False
+15.2315 	EXP 	window1: recordFrameIntervals = True
+16.8955 	EXP 	window1: recordFrameIntervals = False
+16.8956 	EXP 	Screen (0) actual frame rate measured at 60.32Hz
+16.9195 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.9328 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.9449 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.9575 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.9701 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.9824 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.9956 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+17.0093 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+17.0242 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+17.0388 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+17.0392 	DEBUG 	Uploading Texture Font fontname to graphics card
+17.0398 	DEBUG 	Upload of Texture Font fontname complete
+17.4567 	INFO 	keyboard.Keyboard is using ptb backend.
+17.4568 	EXP 	Intentional Binding task: status = STARTED
+17.4721 	EXP 	Created fixation = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=0.0, draggable=False, fillColor=array([1, 1, 1]), fillColorSpace='rgb', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1, 1, 1]), lineWidth=1.0, name='fixation', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.2, 0.2]), units='height', vertices=ndarray(...), win=Window(...), windingRule=None)
+17.4776 	EXP 	Created polygon = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='named', contrast=None, depth=-1.0, draggable=False, fillColor='blueviolet', fillColorSpace='named', fillRGB=array([ 0.08235294, -0.6627451 ,  0.77254902]), interpolate=True, lineColor='white', lineColorSpace='named', lineRGB=array([1, 1, 1]), lineWidth=1.0, name='polygon', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.2, 0.2]), units='height', vertices=ndarray(...), win=Window(...), windingRule=None)
+18.1511 	INFO 	Loaded SoundDevice with PortAudio V19.7.0-devel, revision unknown
+18.1581 	WARNING 	No default speaker specified in Preferences / Hardware, using first speaker found: Microsoft Sound Mapper - Output
+18.1582 	EXP 	sound_1: sampleRate = 44100
+18.1582 	EXP 	sound_1: channels = 2
+18.7615 	EXP 	Sound sound_1 set volume 1.000
+18.9264 	EXP 	Created text1 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.05), italic=False, languageStyle='LTR', name='text1', opacity=1, ori=0.0, pos=array([0. , 0.3]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+18.9398 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+18.9414 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+18.9426 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+18.9437 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+18.9445 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+18.9450 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+18.9458 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+18.9463 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+18.9467 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+18.9469 	DEBUG 	Uploading Texture Font fontname to graphics card
+18.9487 	DEBUG 	Upload of Texture Font fontname complete
+18.9560 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+18.9571 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+18.9588 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+18.9603 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+18.9616 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+18.9629 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+18.9634 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+18.9639 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+18.9642 	DEBUG 	Uploading Texture Font fontname to graphics card
+18.9691 	DEBUG 	Upload of Texture Font fontname complete
+18.9773 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+18.9788 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+18.9799 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+18.9808 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+18.9821 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+18.9833 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+18.9839 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+18.9845 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+18.9848 	DEBUG 	Uploading Texture Font fontname to graphics card
+18.9938 	DEBUG 	Upload of Texture Font fontname complete
+0.0224 	EXP 	textbox: autoLog = True
+0.2552 	DEBUG 	Saving data for Intentional Binding task ExperimentHandler
+0.2576 	INFO 	saved data to C:\Users\Aanch\Downloads\PSY310_Submission\7_Intentional_Binding\Experiment\data\pilot_Intentional Binding task_2026-11-27_19h21.15.603.psydat
+0.2621 	INFO 	saved data to 'C:\\Users\\Aanch\\Downloads\\PSY310_Submission\\7_Intentional_Binding\\Experiment\\data\\pilot_Intentional Binding task_2026-11-27_19h21.15.603.csv'
+0.2796 	INFO 	Stopping keyboard key buffers.

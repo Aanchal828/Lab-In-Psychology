@@ -1,0 +1,15 @@
+Results summary (paste into the report)
+
+Results
+
+One participant (ID 536753) completed 60 trials: three action–tone delays (0.1, 0.4 and 0.7 s), each followed on 75% of trials by the expected 1000 Hz tone (45 trials) and on 25% by an unexpected 400 Hz tone (15 trials). After each trial the participant typed an estimate of the interval in seconds. One trial (0.7 s, expected) had no answer, leaving 59 trials. Three answers typed in milliseconds (trials 58–60) were converted to seconds. Estimation error was calculated as estimate minus actual delay, so a smaller (more negative) error means the interval felt shorter, i.e. stronger binding.
+
+Interval estimates were far longer than the real delays at every level (overall mean ≈ 5.2 s against delays of 0.1–0.7 s; mean error ≈ +4.8 s). Mean estimates were 5.23 s (SD = 2.00, n = 44) for expected tones and 5.11 s (SD = 2.15, n = 15) for unexpected tones. The difference (unexpected − expected) was −0.12 s in estimation error, Welch t(22.5) = −0.19, p = .85. So there was no evidence that expected outcomes were bound more tightly to the action; the small difference went slightly the other way. Estimates did not rise steadily with delay: means were 4.86 s at 0.1 s, 4.73 s at 0.4 s and 6.04 s at 0.7 s. Leaving out the three millisecond answers did not change the pattern (expected 5.45 s, unexpected 5.43 s).
+
+Figure caption
+
+Figure 1. Mean interval estimate (s) for each action–tone delay, split by expected (1000 Hz) and unexpected (400 Hz) tone. Error bars show ±1 SD. Grey bars show the actual delay.
+
+Limitations to mention
+
+Data come from a single participant, with only 15 unexpected trials (5 per delay), so the test has very little power. Estimates were on a much larger scale than the real delays (mostly whole numbers from 2 to 10), which suggests the participant was not judging the interval in real seconds, so the size of the overestimation should not be read literally; the comparison between conditions is still valid because the same scale was used in both. Ruess, Thomaschke and Kiesel (2017) found binding at short delays mainly for predictable outcomes, which a larger sample and more unexpected trials would be needed to test here.

@@ -1,0 +1,1472 @@
+32.5965 	INFO 	Loaded monitor calibration from ['2026_10_02 19:59']
+32.7585 	WARNING 	User requested fullscreen with size [1024  768], but screen is actually [1920, 1080]. Using actual size
+33.3076 	INFO 	Using renderer 'Intel(R) Iris(R) Xe Graphics' for graphics
+33.3076 	INFO 	OpenGL version supported by driver is 4..
+33.4486 	EXP 	Created window1 = Window(allowGUI=True, allowStencil=True, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x000001673E4F80D0>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x000001673E4F8390>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=True, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x000001673E5D7B10>, multiSample=False, name='window1', numSamples=2, pos=[np.float64(0.0), np.float64(0.0)], screen=0, size=array([1920, 1080]), stencilBits=8, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+33.4487 	EXP 	window1: backgroundImage = ''
+33.4487 	EXP 	window1: backgroundFit = 'none'
+34.0758 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+34.0758 	EXP 	window1: recordFrameIntervals = False
+34.2162 	EXP 	window1: recordFrameIntervals = True
+34.3370 	WARNING 	t of last frame was 21.01ms (=1/47)
+35.8846 	EXP 	window1: recordFrameIntervals = False
+35.8847 	EXP 	Screen (0) actual frame rate measured at 59.84Hz
+36.2330 	INFO 	keyboard.Keyboard is using ptb backend.
+36.2331 	EXP 	Intentional Binding task: status = STARTED
+36.2453 	EXP 	Created fixation = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=0.0, draggable=False, fillColor=array([1, 1, 1]), fillColorSpace='rgb', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1, 1, 1]), lineWidth=1.0, name='fixation', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.2, 0.2]), units='height', vertices=ndarray(...), win=Window(...), windingRule=None)
+36.2494 	EXP 	Created polygon = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='named', contrast=None, depth=-1.0, draggable=False, fillColor='blueviolet', fillColorSpace='named', fillRGB=array([ 0.08235294, -0.6627451 ,  0.77254902]), interpolate=True, lineColor='white', lineColorSpace='named', lineRGB=array([1, 1, 1]), lineWidth=1.0, name='polygon', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.2, 0.2]), units='height', vertices=ndarray(...), win=Window(...), windingRule=None)
+36.4017 	INFO 	Loaded psychtoolbox audio version 3.0.19.696976569
+36.6314 	WARNING 	No default speaker specified in Preferences / Hardware, using first speaker found: Speaker (2- Realtek(R) Audio)
+37.2252 	INFO 	Created stream for speaker device: Speaker (2- Realtek(R) Audio) (4.0)
+37.2282 	EXP 	sound_1: sampleRate = 48000
+37.2283 	EXP 	sound_1: channels = None
+37.2292 	EXP 	Sound sound_1 set volume 1.000
+37.3399 	EXP 	Created text1 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.05), italic=False, languageStyle='LTR', name='text1', opacity=1, ori=0.0, pos=array([0. , 0.3]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+0.0084 	EXP 	textbox: autoLog = True
+0.0752 	EXP 	Imported Intentional Binding.csv as conditions, 12 conditions, 3 params
+0.0769 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'delay': np.float64(0.4), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+0.0815 	EXP 	fixation: autoDraw = True
+1.0146 	INFO 	Keyboard events cleared
+1.0145 	EXP 	polygon: autoDraw = True
+1.0811 	EXP 	fixation: autoDraw = False
+41.6448 	EXP 	Device response: <KeyPress from None: t=41.58931529999245, value=space, duration=None>
+41.6471 	DATA 	Keypress: space
+41.6505 	EXP 	fixation: autoDraw = False
+41.6505 	EXP 	polygon: autoDraw = False
+41.7467 	EXP 	Device response: <KeyPress from None: t=41.58931529999245, value=space, duration=0.14806340006180108>
+42.0319 	EXP 	Sound sound_1 reached end of file
+42.0478 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+42.3476 	EXP 	Sound sound_1 stopped
+42.4074 	EXP 	text1: autoDraw = True
+42.4074 	EXP 	textbox: autoDraw = True
+45.1657 	DATA 	Keypress: 3
+45.1770 	EXP 	Device response: <KeyPress from None: t=45.15950619999785, value=3, duration=None>
+45.3006 	EXP 	Device response: <KeyPress from None: t=45.15950619999785, value=3, duration=0.13231030001770705>
+45.5652 	DATA 	Keypress: space
+45.5666 	EXP 	Device response: <KeyPress from None: t=45.557372000068426, value=space, duration=None>
+45.7319 	EXP 	Device response: <KeyPress from None: t=45.557372000068426, value=space, duration=0.15829469996970147>
+47.9681 	DATA 	Mouse: Left button down, pos=(1053,216)
+48.0112 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'delay': np.float64(0.1), 'freq': np.int64(400), 'condition': 'unexp', 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+48.0146 	EXP 	text1: autoDraw = False
+48.0146 	EXP 	textbox: autoDraw = False
+48.0146 	EXP 	fixation: autoDraw = True
+48.0530 	DATA 	Mouse:  Left button up, pos=(1052,215)
+49.0161 	INFO 	Keyboard events cleared
+49.0160 	EXP 	fixation: autoDraw = False
+49.0160 	EXP 	polygon: autoDraw = True
+49.7833 	EXP 	Device response: <KeyPress from None: t=49.76913220004644, value=space, duration=None>
+49.7843 	DATA 	Keypress: space
+49.7995 	EXP 	fixation: autoDraw = False
+49.7995 	EXP 	polygon: autoDraw = False
+49.8665 	EXP 	Sound sound_1 reached end of file
+49.8828 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+49.8833 	EXP 	Device response: <KeyPress from None: t=49.76913220004644, value=space, duration=0.10825439996551722>
+50.1851 	EXP 	Sound sound_1 stopped
+50.1959 	EXP 	text1: autoDraw = True
+50.1959 	EXP 	textbox: autoDraw = True
+51.2045 	DATA 	Keypress: 4
+51.2187 	EXP 	Device response: <KeyPress from None: t=51.20137769996654, value=4, duration=None>
+51.3681 	EXP 	Device response: <KeyPress from None: t=51.20137769996654, value=4, duration=0.1558284000493586>
+51.9362 	DATA 	Mouse: Left button down, pos=(1035,230)
+51.9370 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'delay': np.float64(0.4), 'freq': np.int64(400), 'condition': 'unexp', 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+51.9504 	EXP 	text1: autoDraw = False
+51.9504 	EXP 	textbox: autoDraw = False
+51.9504 	EXP 	fixation: autoDraw = True
+52.0687 	DATA 	Mouse:  Left button up, pos=(1035,230)
+52.9518 	INFO 	Keyboard events cleared
+52.9515 	EXP 	fixation: autoDraw = False
+52.9515 	EXP 	polygon: autoDraw = True
+54.2354 	EXP 	Device response: <KeyPress from None: t=54.224298599991016, value=space, duration=None>
+54.2374 	DATA 	Keypress: space
+54.2520 	EXP 	fixation: autoDraw = False
+54.2520 	EXP 	polygon: autoDraw = False
+54.4185 	EXP 	Device response: <KeyPress from None: t=54.224298599991016, value=space, duration=0.1787894000299275>
+54.6192 	EXP 	Sound sound_1 reached end of file
+54.6354 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+54.9361 	EXP 	Sound sound_1 stopped
+54.9473 	EXP 	text1: autoDraw = True
+54.9473 	EXP 	textbox: autoDraw = True
+56.3870 	DATA 	Keypress: 4
+56.3901 	EXP 	Device response: <KeyPress from None: t=56.38198309997097, value=4, duration=None>
+56.5036 	EXP 	Device response: <KeyPress from None: t=56.38198309997097, value=4, duration=0.11976230004802346>
+57.1573 	DATA 	Mouse: Left button down, pos=(1008,237)
+57.1584 	EXP 	New trial (rep=0, index=3): <Trial 3 (3 in rep 0) data={'delay': np.float64(0.4), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 3, 'thisTrialN': 3, 'thisRepN': 0}>
+57.1691 	EXP 	text1: autoDraw = False
+57.1691 	EXP 	textbox: autoDraw = False
+57.1691 	EXP 	fixation: autoDraw = True
+57.3057 	DATA 	Mouse:  Left button up, pos=(1008,237)
+58.1704 	INFO 	Keyboard events cleared
+58.1701 	EXP 	fixation: autoDraw = False
+58.1701 	EXP 	polygon: autoDraw = True
+58.8539 	EXP 	Device response: <KeyPress from None: t=58.84908940002788, value=space, duration=None>
+58.8560 	DATA 	Keypress: space
+58.8697 	EXP 	fixation: autoDraw = False
+58.8697 	EXP 	polygon: autoDraw = False
+58.9704 	EXP 	Device response: <KeyPress from None: t=58.84908940002788, value=space, duration=0.11797360004857183>
+59.2368 	EXP 	Sound sound_1 reached end of file
+59.2532 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+59.5557 	EXP 	Sound sound_1 stopped
+59.5659 	EXP 	text1: autoDraw = True
+59.5659 	EXP 	textbox: autoDraw = True
+60.9467 	DATA 	Keypress: 5
+60.9611 	EXP 	Device response: <KeyPress from None: t=60.94226859998889, value=5, duration=None>
+61.0727 	EXP 	Device response: <KeyPress from None: t=60.94226859998889, value=5, duration=0.12591280008200556>
+61.6238 	DATA 	Mouse: Left button down, pos=(1012,212)
+61.6252 	EXP 	New trial (rep=0, index=4): <Trial 4 (4 in rep 0) data={'delay': np.float64(0.1), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 4, 'thisTrialN': 4, 'thisRepN': 0}>
+61.6374 	EXP 	text1: autoDraw = False
+61.6374 	EXP 	textbox: autoDraw = False
+61.6374 	EXP 	fixation: autoDraw = True
+61.7409 	DATA 	Mouse:  Left button up, pos=(1013,212)
+62.6385 	INFO 	Keyboard events cleared
+62.6383 	EXP 	fixation: autoDraw = False
+62.6383 	EXP 	polygon: autoDraw = True
+63.0054 	EXP 	Device response: <KeyPress from None: t=62.996147400001064, value=space, duration=None>
+63.0080 	DATA 	Keypress: space
+63.0224 	EXP 	fixation: autoDraw = False
+63.0224 	EXP 	polygon: autoDraw = False
+63.0886 	EXP 	Sound sound_1 reached end of file
+63.1048 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+63.1393 	EXP 	Device response: <KeyPress from None: t=62.996147400001064, value=space, duration=0.13278049998916686>
+63.4062 	EXP 	Sound sound_1 stopped
+63.4175 	EXP 	text1: autoDraw = True
+63.4175 	EXP 	textbox: autoDraw = True
+64.6895 	DATA 	Keypress: 2
+64.6933 	EXP 	Device response: <KeyPress from None: t=64.6848892000271, value=2, duration=None>
+64.8070 	EXP 	Device response: <KeyPress from None: t=64.6848892000271, value=2, duration=0.11664360004942864>
+65.2616 	DATA 	Mouse: Left button down, pos=(1013,211)
+65.2736 	EXP 	New trial (rep=0, index=5): <Trial 5 (5 in rep 0) data={'delay': np.float64(0.7), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 5, 'thisTrialN': 5, 'thisRepN': 0}>
+65.2893 	EXP 	text1: autoDraw = False
+65.2893 	EXP 	textbox: autoDraw = False
+65.2893 	EXP 	fixation: autoDraw = True
+65.3596 	DATA 	Mouse:  Left button up, pos=(1013,211)
+66.2726 	INFO 	Keyboard events cleared
+66.2725 	EXP 	polygon: autoDraw = True
+66.2892 	EXP 	fixation: autoDraw = False
+66.9739 	EXP 	Device response: <KeyPress from None: t=66.97011700004805, value=space, duration=None>
+66.9760 	DATA 	Keypress: space
+66.9897 	EXP 	fixation: autoDraw = False
+66.9897 	EXP 	polygon: autoDraw = False
+67.1069 	EXP 	Device response: <KeyPress from None: t=66.97011700004805, value=space, duration=0.12803359993267804>
+67.6732 	EXP 	Sound sound_1 reached end of file
+67.6897 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+67.9892 	EXP 	Sound sound_1 stopped
+68.0019 	EXP 	text1: autoDraw = True
+68.0019 	EXP 	textbox: autoDraw = True
+69.0116 	DATA 	Keypress: 6
+69.0251 	EXP 	Device response: <KeyPress from None: t=69.01100529998075, value=6, duration=None>
+69.1406 	EXP 	Device response: <KeyPress from None: t=69.01100529998075, value=6, duration=0.11630300001706928>
+70.3085 	DATA 	Mouse: Left button down, pos=(1013,211)
+70.3094 	EXP 	New trial (rep=0, index=6): <Trial 6 (6 in rep 0) data={'delay': np.float64(0.7), 'freq': np.int64(400), 'condition': 'unexp', 'thisN': 6, 'thisTrialN': 6, 'thisRepN': 0}>
+70.3242 	EXP 	text1: autoDraw = False
+70.3242 	EXP 	textbox: autoDraw = False
+70.3242 	EXP 	fixation: autoDraw = True
+70.3932 	DATA 	Mouse:  Left button up, pos=(1013,211)
+71.3248 	INFO 	Keyboard events cleared
+71.3246 	EXP 	fixation: autoDraw = False
+71.3246 	EXP 	polygon: autoDraw = True
+72.7760 	EXP 	Device response: <KeyPress from None: t=72.76391390000936, value=space, duration=None>
+72.7783 	DATA 	Keypress: space
+72.7921 	EXP 	fixation: autoDraw = False
+72.7921 	EXP 	polygon: autoDraw = False
+72.9586 	EXP 	Device response: <KeyPress from None: t=72.76391390000936, value=space, duration=0.19159790000412613>
+73.4593 	EXP 	Sound sound_1 reached end of file
+73.4755 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+73.7745 	EXP 	Sound sound_1 stopped
+73.7868 	EXP 	text1: autoDraw = True
+73.7868 	EXP 	textbox: autoDraw = True
+75.5000 	DATA 	Keypress: 7
+75.5127 	EXP 	Device response: <KeyPress from None: t=75.49765450006817, value=7, duration=None>
+75.6934 	EXP 	Device response: <KeyPress from None: t=75.49765450006817, value=7, duration=0.18004119989927858>
+75.9102 	DATA 	Mouse: Left button down, pos=(1013,211)
+75.9110 	EXP 	New trial (rep=0, index=7): <Trial 7 (7 in rep 0) data={'delay': np.float64(0.1), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 7, 'thisTrialN': 7, 'thisRepN': 0}>
+75.9263 	EXP 	text1: autoDraw = False
+75.9263 	EXP 	textbox: autoDraw = False
+75.9263 	EXP 	fixation: autoDraw = True
+76.0286 	DATA 	Mouse:  Left button up, pos=(1013,211)
+76.9102 	INFO 	Keyboard events cleared
+76.9101 	EXP 	polygon: autoDraw = True
+76.9266 	EXP 	fixation: autoDraw = False
+77.7953 	EXP 	Device response: <KeyPress from None: t=77.79461570002604, value=space, duration=None>
+77.7964 	DATA 	Keypress: space
+77.8276 	EXP 	fixation: autoDraw = False
+77.8276 	EXP 	polygon: autoDraw = False
+77.9115 	EXP 	Sound sound_1 reached end of file
+77.9275 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+77.9447 	EXP 	Device response: <KeyPress from None: t=77.79461570002604, value=space, duration=0.13929309998638928>
+78.2236 	EXP 	Sound sound_1 stopped
+78.2371 	EXP 	text1: autoDraw = True
+78.2371 	EXP 	textbox: autoDraw = True
+79.0516 	DATA 	Keypress: 4
+79.0611 	EXP 	Device response: <KeyPress from None: t=79.0511784000555, value=4, duration=None>
+79.1789 	EXP 	Device response: <KeyPress from None: t=79.0511784000555, value=4, duration=0.12611910002306104>
+79.4343 	DATA 	Mouse: Left button down, pos=(1013,211)
+79.4450 	EXP 	New trial (rep=0, index=8): <Trial 8 (8 in rep 0) data={'delay': np.float64(0.7), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 8, 'thisTrialN': 8, 'thisRepN': 0}>
+79.4609 	EXP 	text1: autoDraw = False
+79.4609 	EXP 	textbox: autoDraw = False
+79.4609 	EXP 	fixation: autoDraw = True
+79.5467 	DATA 	Mouse:  Left button up, pos=(1013,211)
+80.4454 	INFO 	Keyboard events cleared
+80.4452 	EXP 	polygon: autoDraw = True
+80.4617 	EXP 	fixation: autoDraw = False
+82.3458 	EXP 	Device response: <KeyPress from None: t=82.33963040006347, value=space, duration=None>
+82.3478 	DATA 	Keypress: space
+82.3619 	EXP 	fixation: autoDraw = False
+82.3619 	EXP 	polygon: autoDraw = False
+82.5454 	EXP 	Device response: <KeyPress from None: t=82.33963040006347, value=space, duration=0.1993765999795869>
+83.0305 	EXP 	Sound sound_1 reached end of file
+83.0456 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+83.3453 	EXP 	Sound sound_1 stopped
+83.3614 	EXP 	text1: autoDraw = True
+83.3614 	EXP 	textbox: autoDraw = True
+84.2215 	DATA 	Keypress: 6
+84.2303 	EXP 	Device response: <KeyPress from None: t=84.22118260001298, value=6, duration=None>
+84.3978 	EXP 	Device response: <KeyPress from None: t=84.22118260001298, value=6, duration=0.16139100003056228>
+84.7646 	DATA 	Mouse: Left button down, pos=(1013,209)
+84.7655 	EXP 	New trial (rep=0, index=9): <Trial 9 (9 in rep 0) data={'delay': np.float64(0.1), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 9, 'thisTrialN': 9, 'thisRepN': 0}>
+84.7796 	EXP 	text1: autoDraw = False
+84.7796 	EXP 	textbox: autoDraw = False
+84.7796 	EXP 	fixation: autoDraw = True
+84.8661 	DATA 	Mouse:  Left button up, pos=(1013,209)
+85.7805 	INFO 	Keyboard events cleared
+85.7804 	EXP 	fixation: autoDraw = False
+85.7804 	EXP 	polygon: autoDraw = True
+86.4638 	EXP 	Device response: <KeyPress from None: t=86.45120740006678, value=space, duration=None>
+86.4647 	DATA 	Keypress: space
+86.4804 	EXP 	fixation: autoDraw = False
+86.4804 	EXP 	polygon: autoDraw = False
+86.5473 	EXP 	Sound sound_1 reached end of file
+86.5637 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+86.6974 	EXP 	Device response: <KeyPress from None: t=86.45120740006678, value=space, duration=0.2387246999423951>
+86.8671 	EXP 	Sound sound_1 stopped
+86.8809 	EXP 	text1: autoDraw = True
+86.8809 	EXP 	textbox: autoDraw = True
+87.4983 	DATA 	Keypress: 5
+87.5002 	EXP 	Device response: <KeyPress from None: t=87.49738449999131, value=5, duration=None>
+87.6661 	EXP 	Device response: <KeyPress from None: t=87.49738449999131, value=5, duration=0.1603118000784889>
+88.0319 	DATA 	Mouse: Left button down, pos=(1013,209)
+88.0324 	EXP 	New trial (rep=0, index=10): <Trial 10 (10 in rep 0) data={'delay': np.float64(0.7), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 10, 'thisTrialN': 10, 'thisRepN': 0}>
+88.0479 	EXP 	text1: autoDraw = False
+88.0479 	EXP 	textbox: autoDraw = False
+88.0479 	EXP 	fixation: autoDraw = True
+88.0997 	DATA 	Mouse:  Left button up, pos=(1013,209)
+89.0319 	INFO 	Keyboard events cleared
+89.0317 	EXP 	polygon: autoDraw = True
+89.0483 	EXP 	fixation: autoDraw = False
+89.3321 	EXP 	Device response: <KeyPress from None: t=89.33161820005625, value=space, duration=None>
+89.3334 	DATA 	Keypress: space
+89.3480 	EXP 	fixation: autoDraw = False
+89.3480 	EXP 	polygon: autoDraw = False
+89.5317 	EXP 	Device response: <KeyPress from None: t=89.33161820005625, value=space, duration=0.19421069999225438>
+90.0152 	EXP 	Sound sound_1 reached end of file
+90.0315 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+90.3330 	EXP 	Sound sound_1 stopped
+90.3447 	EXP 	text1: autoDraw = True
+90.3447 	EXP 	textbox: autoDraw = True
+90.6161 	DATA 	Keypress: 4
+90.6172 	EXP 	Device response: <KeyPress from None: t=90.61145209998358, value=4, duration=None>
+90.7990 	EXP 	Device response: <KeyPress from None: t=90.61145209998358, value=4, duration=0.1735508000710979>
+91.0669 	DATA 	Mouse: Left button down, pos=(1013,209)
+91.0684 	EXP 	New trial (rep=0, index=11): <Trial 11 (11 in rep 0) data={'delay': np.float64(0.4), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 11, 'thisTrialN': 11, 'thisRepN': 0}>
+91.0820 	EXP 	text1: autoDraw = False
+91.0820 	EXP 	textbox: autoDraw = False
+91.0820 	EXP 	fixation: autoDraw = True
+91.1848 	DATA 	Mouse:  Left button up, pos=(1013,209)
+92.0824 	INFO 	Keyboard events cleared
+92.0823 	EXP 	fixation: autoDraw = False
+92.0823 	EXP 	polygon: autoDraw = True
+92.7842 	EXP 	Device response: <KeyPress from None: t=92.77175399998669, value=4, duration=None>
+92.7855 	DATA 	Keypress: 4
+92.8343 	EXP 	Device response: <KeyPress from None: t=92.77175399998669, value=4, duration=0.061257800087332726>
+93.2665 	EXP 	Device response: <KeyPress from None: t=93.25353910005651, value=space, duration=None>
+93.2676 	DATA 	Keypress: space
+93.2829 	EXP 	fixation: autoDraw = False
+93.2829 	EXP 	polygon: autoDraw = False
+93.4497 	EXP 	Device response: <KeyPress from None: t=93.25353910005651, value=space, duration=0.1913985999999568>
+93.6506 	EXP 	Sound sound_1 reached end of file
+93.6667 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+93.9666 	EXP 	Sound sound_1 stopped
+93.9778 	EXP 	text1: autoDraw = True
+93.9778 	EXP 	textbox: autoDraw = True
+94.5408 	DATA 	Keypress: 4
+94.5508 	EXP 	Device response: <KeyPress from None: t=94.53965699998662, value=4, duration=None>
+94.6847 	EXP 	Device response: <KeyPress from None: t=94.53965699998662, value=4, duration=0.1361092000734061>
+95.0558 	DATA 	Mouse: Left button down, pos=(1013,209)
+95.0681 	EXP 	New trial (rep=1, index=0): <Trial 12 (0 in rep 1) data={'delay': np.float64(0.7), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 12, 'thisTrialN': 0, 'thisRepN': 1}>
+95.0841 	EXP 	text1: autoDraw = False
+95.0841 	EXP 	textbox: autoDraw = False
+95.0841 	EXP 	fixation: autoDraw = True
+95.1533 	DATA 	Mouse:  Left button up, pos=(1013,209)
+96.0673 	INFO 	Keyboard events cleared
+96.0672 	EXP 	polygon: autoDraw = True
+96.0839 	EXP 	fixation: autoDraw = False
+96.4344 	EXP 	Device response: <KeyPress from None: t=96.42164600000251, value=5, duration=None>
+96.4354 	DATA 	Keypress: 5
+96.6022 	EXP 	Device response: <KeyPress from None: t=96.42164600000251, value=5, duration=0.1744876999873668>
+97.3677 	EXP 	Device response: <KeyPress from None: t=97.36508730007336, value=space, duration=None>
+97.3687 	DATA 	Keypress: space
+97.3844 	EXP 	fixation: autoDraw = False
+97.3844 	EXP 	polygon: autoDraw = False
+97.5511 	EXP 	Device response: <KeyPress from None: t=97.36508730007336, value=space, duration=0.17809389997273684>
+98.0519 	EXP 	Sound sound_1 reached end of file
+98.0682 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+98.3665 	EXP 	Sound sound_1 stopped
+98.3785 	EXP 	text1: autoDraw = True
+98.3785 	EXP 	textbox: autoDraw = True
+98.6269 	DATA 	Keypress: 5
+98.6357 	EXP 	Device response: <KeyPress from None: t=98.62536150007509, value=5, duration=None>
+98.8026 	EXP 	Device response: <KeyPress from None: t=98.62536150007509, value=5, duration=0.1640362999169156>
+99.1697 	DATA 	Mouse: Left button down, pos=(1013,209)
+99.1710 	EXP 	New trial (rep=1, index=1): <Trial 13 (1 in rep 1) data={'delay': np.float64(0.1), 'freq': np.int64(400), 'condition': 'unexp', 'thisN': 13, 'thisTrialN': 1, 'thisRepN': 1}>
+99.1849 	EXP 	text1: autoDraw = False
+99.1849 	EXP 	textbox: autoDraw = False
+99.1849 	EXP 	fixation: autoDraw = True
+99.2879 	DATA 	Mouse:  Left button up, pos=(1013,209)
+100.1854 	INFO 	Keyboard events cleared
+100.1854 	EXP 	fixation: autoDraw = False
+100.1854 	EXP 	polygon: autoDraw = True
+100.8366 	EXP 	Device response: <KeyPress from None: t=100.83202680002432, value=4, duration=None>
+100.8376 	DATA 	Keypress: 4
+100.9878 	EXP 	Device response: <KeyPress from None: t=100.83202680002432, value=4, duration=0.15549529995769262>
+101.7194 	EXP 	Device response: <KeyPress from None: t=101.71900939999614, value=space, duration=None>
+101.7205 	DATA 	Keypress: space
+101.7359 	EXP 	fixation: autoDraw = False
+101.7359 	EXP 	polygon: autoDraw = False
+101.8037 	EXP 	Sound sound_1 reached end of file
+101.8198 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+101.9372 	EXP 	Device response: <KeyPress from None: t=101.71900939999614, value=space, duration=0.21350170008372515>
+102.1149 	EXP 	Sound sound_1 stopped
+102.1285 	EXP 	text1: autoDraw = True
+102.1285 	EXP 	textbox: autoDraw = True
+102.5203 	DATA 	Keypress: 4
+102.5229 	EXP 	Device response: <KeyPress from None: t=102.51315550005529, value=4, duration=None>
+102.7035 	EXP 	Device response: <KeyPress from None: t=102.51315550005529, value=4, duration=0.17704989993944764>
+103.2223 	DATA 	Mouse: Left button down, pos=(1015,209)
+103.2234 	EXP 	New trial (rep=1, index=2): <Trial 14 (2 in rep 1) data={'delay': np.float64(0.4), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 14, 'thisTrialN': 2, 'thisRepN': 1}>
+103.2366 	EXP 	text1: autoDraw = False
+103.2366 	EXP 	textbox: autoDraw = False
+103.2366 	EXP 	fixation: autoDraw = True
+103.3561 	DATA 	Mouse:  Left button up, pos=(1015,209)
+104.2371 	INFO 	Keyboard events cleared
+104.2369 	EXP 	fixation: autoDraw = False
+104.2369 	EXP 	polygon: autoDraw = True
+104.7380 	EXP 	Device response: <KeyPress from None: t=104.7374950000085, value=space, duration=None>
+104.7399 	DATA 	Keypress: space
+104.7543 	EXP 	fixation: autoDraw = False
+104.7543 	EXP 	polygon: autoDraw = False
+104.8735 	EXP 	Device response: <KeyPress from None: t=104.7374950000085, value=space, duration=0.13568189996294677>
+105.1216 	EXP 	Sound sound_1 reached end of file
+105.1377 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+105.4347 	EXP 	Sound sound_1 stopped
+105.4478 	EXP 	text1: autoDraw = True
+105.4478 	EXP 	textbox: autoDraw = True
+106.2886 	DATA 	Keypress: 3
+106.2913 	EXP 	Device response: <KeyPress from None: t=106.28136799996719, value=3, duration=None>
+106.4056 	EXP 	Device response: <KeyPress from None: t=106.28136799996719, value=3, duration=0.10945960006210953>
+106.9887 	DATA 	Keypress: space
+106.9901 	EXP 	Device response: <KeyPress from None: t=106.98312920005992, value=space, duration=None>
+107.1051 	EXP 	Device response: <KeyPress from None: t=106.98312920005992, value=space, duration=0.105919299996458>
+108.7776 	DATA 	Mouse: Left button down, pos=(1015,209)
+108.7897 	EXP 	New trial (rep=1, index=3): <Trial 15 (3 in rep 1) data={'delay': np.float64(0.1), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 15, 'thisTrialN': 3, 'thisRepN': 1}>
+108.8054 	EXP 	text1: autoDraw = False
+108.8054 	EXP 	textbox: autoDraw = False
+108.8054 	EXP 	fixation: autoDraw = True
+108.8916 	DATA 	Mouse:  Left button up, pos=(1015,209)
+109.7892 	INFO 	Keyboard events cleared
+109.7891 	EXP 	polygon: autoDraw = True
+109.8057 	EXP 	fixation: autoDraw = False
+111.5415 	EXP 	Device response: <KeyPress from None: t=111.53017629997339, value=space, duration=None>
+111.5450 	DATA 	Keypress: space
+111.5567 	EXP 	fixation: autoDraw = False
+111.5567 	EXP 	polygon: autoDraw = False
+111.6411 	EXP 	Sound sound_1 reached end of file
+111.6570 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+111.6421 	EXP 	Device response: <KeyPress from None: t=111.53017629997339, value=space, duration=0.09662070008926094>
+111.9573 	EXP 	Sound sound_1 stopped
+111.9692 	EXP 	text1: autoDraw = True
+111.9692 	EXP 	textbox: autoDraw = True
+112.6244 	DATA 	Keypress: 7
+112.6272 	EXP 	Device response: <KeyPress from None: t=112.61907500005327, value=7, duration=None>
+112.7749 	EXP 	Device response: <KeyPress from None: t=112.61907500005327, value=7, duration=0.14030969992745668>
+113.0124 	DATA 	Mouse: Left button down, pos=(1015,209)
+113.0251 	EXP 	New trial (rep=1, index=4): <Trial 16 (4 in rep 1) data={'delay': np.float64(0.4), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 16, 'thisTrialN': 4, 'thisRepN': 1}>
+113.0409 	EXP 	text1: autoDraw = False
+113.0409 	EXP 	textbox: autoDraw = False
+113.0409 	EXP 	fixation: autoDraw = True
+113.1278 	DATA 	Mouse:  Left button up, pos=(1015,209)
+114.0250 	INFO 	Keyboard events cleared
+114.0246 	EXP 	polygon: autoDraw = True
+114.0420 	EXP 	fixation: autoDraw = False
+116.2087 	EXP 	Device response: <KeyPress from None: t=116.20536939997692, value=space, duration=None>
+116.2104 	DATA 	Keypress: space
+116.2247 	EXP 	fixation: autoDraw = False
+116.2247 	EXP 	polygon: autoDraw = False
+116.3585 	EXP 	Device response: <KeyPress from None: t=116.20536939997692, value=space, duration=0.14763300004415214>
+116.5932 	EXP 	Sound sound_1 reached end of file
+116.6091 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+116.9069 	EXP 	Sound sound_1 stopped
+116.9195 	EXP 	text1: autoDraw = True
+116.9195 	EXP 	textbox: autoDraw = True
+132.5481 	DATA 	Keypress: 4
+132.5493 	EXP 	Device response: <KeyPress from None: t=132.5368002000032, value=4, duration=None>
+132.6499 	EXP 	Device response: <KeyPress from None: t=132.5368002000032, value=4, duration=0.10450800007674843>
+133.7176 	DATA 	Mouse: Left button down, pos=(1015,209)
+133.7326 	EXP 	New trial (rep=1, index=5): <Trial 17 (5 in rep 1) data={'delay': np.float64(0.4), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 17, 'thisTrialN': 5, 'thisRepN': 1}>
+133.7480 	EXP 	text1: autoDraw = False
+133.7480 	EXP 	textbox: autoDraw = False
+133.7480 	EXP 	fixation: autoDraw = True
+133.8332 	DATA 	Mouse:  Left button up, pos=(1015,209)
+134.7325 	INFO 	Keyboard events cleared
+134.7324 	EXP 	polygon: autoDraw = True
+134.7489 	EXP 	fixation: autoDraw = False
+135.2489 	EXP 	Device response: <KeyPress from None: t=135.23687210003845, value=space, duration=None>
+135.2498 	DATA 	Keypress: space
+135.2655 	EXP 	fixation: autoDraw = False
+135.2655 	EXP 	polygon: autoDraw = False
+135.4492 	EXP 	Device response: <KeyPress from None: t=135.23687210003845, value=space, duration=0.21100300003308803>
+135.6329 	EXP 	Sound sound_1 reached end of file
+135.6492 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+135.9452 	EXP 	Sound sound_1 stopped
+135.9589 	EXP 	text1: autoDraw = True
+135.9589 	EXP 	textbox: autoDraw = True
+136.7063 	DATA 	Keypress: 4
+136.7166 	EXP 	Device response: <KeyPress from None: t=136.7017434000736, value=4, duration=None>
+136.8177 	EXP 	Device response: <KeyPress from None: t=136.7017434000736, value=4, duration=0.1121230999706313>
+137.0250 	DATA 	Mouse: Left button down, pos=(1015,209)
+137.0340 	EXP 	New trial (rep=1, index=6): <Trial 18 (6 in rep 1) data={'delay': np.float64(0.7), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 18, 'thisTrialN': 6, 'thisRepN': 1}>
+137.0496 	EXP 	text1: autoDraw = False
+137.0496 	EXP 	textbox: autoDraw = False
+137.0496 	EXP 	fixation: autoDraw = True
+137.1530 	DATA 	Mouse:  Left button up, pos=(1015,209)
+138.0334 	INFO 	Keyboard events cleared
+138.0333 	EXP 	polygon: autoDraw = True
+138.0501 	EXP 	fixation: autoDraw = False
+138.3347 	EXP 	Device response: <KeyPress from None: t=138.33294620004017, value=5, duration=None>
+138.3362 	DATA 	Keypress: 5
+138.5008 	EXP 	Device response: <KeyPress from None: t=138.33294620004017, value=5, duration=0.16564549994654953>
+139.2343 	EXP 	Device response: <KeyPress from None: t=139.23288170003798, value=space, duration=None>
+139.2356 	DATA 	Keypress: space
+139.2502 	EXP 	fixation: autoDraw = False
+139.2502 	EXP 	polygon: autoDraw = False
+139.4008 	EXP 	Device response: <KeyPress from None: t=139.23288170003798, value=space, duration=0.1662335000000894>
+139.9199 	EXP 	Sound sound_1 reached end of file
+139.9355 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+140.2369 	EXP 	Sound sound_1 stopped
+140.2510 	EXP 	text1: autoDraw = True
+140.2510 	EXP 	textbox: autoDraw = True
+141.8853 	DATA 	Keypress: 6
+141.8864 	EXP 	Device response: <KeyPress from None: t=141.87918990000617, value=6, duration=None>
+142.0525 	EXP 	Device response: <KeyPress from None: t=141.87918990000617, value=6, duration=0.15990029997192323>
+142.3540 	DATA 	Mouse: Left button down, pos=(1015,209)
+142.3551 	EXP 	New trial (rep=1, index=7): <Trial 19 (7 in rep 1) data={'delay': np.float64(0.7), 'freq': np.int64(400), 'condition': 'unexp', 'thisN': 19, 'thisTrialN': 7, 'thisRepN': 1}>
+142.3683 	EXP 	text1: autoDraw = False
+142.3683 	EXP 	textbox: autoDraw = False
+142.3683 	EXP 	fixation: autoDraw = True
+142.4713 	DATA 	Mouse:  Left button up, pos=(1015,209)
+143.3685 	INFO 	Keyboard events cleared
+143.3684 	EXP 	fixation: autoDraw = False
+143.3684 	EXP 	polygon: autoDraw = True
+144.0863 	EXP 	Device response: <KeyPress from None: t=144.07760580000468, value=space, duration=None>
+144.0881 	DATA 	Keypress: space
+144.1024 	EXP 	fixation: autoDraw = False
+144.1024 	EXP 	polygon: autoDraw = False
+144.2362 	EXP 	Device response: <KeyPress from None: t=144.07760580000468, value=space, duration=0.15672860003542155>
+144.7861 	EXP 	Sound sound_1 reached end of file
+144.8026 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+145.1012 	EXP 	Sound sound_1 stopped
+145.1142 	EXP 	text1: autoDraw = True
+145.1142 	EXP 	textbox: autoDraw = True
+146.2367 	DATA 	Keypress: 7
+146.2390 	EXP 	Device response: <KeyPress from None: t=146.2330356000457, value=7, duration=None>
+146.3551 	EXP 	Device response: <KeyPress from None: t=146.2330356000457, value=7, duration=0.11263909994158894>
+147.0078 	DATA 	Mouse: Left button down, pos=(1015,209)
+147.0211 	EXP 	New trial (rep=1, index=8): <Trial 20 (8 in rep 1) data={'delay': np.float64(0.1), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 20, 'thisTrialN': 8, 'thisRepN': 1}>
+147.0369 	EXP 	text1: autoDraw = False
+147.0369 	EXP 	textbox: autoDraw = False
+147.0369 	EXP 	fixation: autoDraw = True
+147.1733 	DATA 	Mouse:  Left button up, pos=(1015,209)
+148.0204 	INFO 	Keyboard events cleared
+148.0203 	EXP 	polygon: autoDraw = True
+148.0371 	EXP 	fixation: autoDraw = False
+149.1379 	EXP 	Device response: <KeyPress from None: t=149.13345339999069, value=space, duration=None>
+149.1396 	DATA 	Keypress: space
+149.1541 	EXP 	fixation: autoDraw = False
+149.1541 	EXP 	polygon: autoDraw = False
+149.2220 	EXP 	Sound sound_1 reached end of file
+149.2378 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+149.3384 	EXP 	Device response: <KeyPress from None: t=149.13345339999069, value=space, duration=0.19204090000130236>
+149.5348 	EXP 	Sound sound_1 stopped
+149.5469 	EXP 	text1: autoDraw = True
+149.5469 	EXP 	textbox: autoDraw = True
+150.3944 	DATA 	Keypress: 8
+150.4077 	EXP 	Device response: <KeyPress from None: t=150.38955550000537, value=8, duration=None>
+150.5236 	EXP 	Device response: <KeyPress from None: t=150.38955550000537, value=8, duration=0.12814679997973144>
+151.0605 	DATA 	Mouse: Left button down, pos=(1017,217)
+151.0731 	EXP 	New trial (rep=1, index=9): <Trial 21 (9 in rep 1) data={'delay': np.float64(0.4), 'freq': np.int64(400), 'condition': 'unexp', 'thisN': 21, 'thisTrialN': 9, 'thisRepN': 1}>
+151.0882 	EXP 	text1: autoDraw = False
+151.0882 	EXP 	textbox: autoDraw = False
+151.0882 	EXP 	fixation: autoDraw = True
+151.1914 	DATA 	Mouse:  Left button up, pos=(1017,217)
+152.0725 	INFO 	Keyboard events cleared
+152.0724 	EXP 	polygon: autoDraw = True
+152.0885 	EXP 	fixation: autoDraw = False
+152.4261 	DATA 	Keypress: 4
+152.4402 	EXP 	Device response: <KeyPress from None: t=152.42492260003928, value=4, duration=None>
+152.5893 	EXP 	Device response: <KeyPress from None: t=152.42492260003928, value=4, duration=0.15028159995563328>
+153.4560 	EXP 	Device response: <KeyPress from None: t=153.45528830005787, value=space, duration=None>
+153.4580 	DATA 	Keypress: space
+153.4727 	EXP 	fixation: autoDraw = False
+153.4727 	EXP 	polygon: autoDraw = False
+153.6236 	EXP 	Device response: <KeyPress from None: t=153.45528830005787, value=space, duration=0.1632499999832362>
+153.8393 	EXP 	Sound sound_1 reached end of file
+153.8556 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+154.1538 	EXP 	Sound sound_1 stopped
+154.1635 	EXP 	text1: autoDraw = True
+154.1635 	EXP 	textbox: autoDraw = True
+154.8237 	DATA 	Keypress: 4
+154.8262 	EXP 	Device response: <KeyPress from None: t=154.82157270004973, value=4, duration=None>
+154.9743 	EXP 	Device response: <KeyPress from None: t=154.82157270004973, value=4, duration=0.15003619994968176>
+155.1972 	DATA 	Mouse: Left button down, pos=(1017,218)
+155.2074 	EXP 	New trial (rep=1, index=10): <Trial 22 (10 in rep 1) data={'delay': np.float64(0.7), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 22, 'thisTrialN': 10, 'thisRepN': 1}>
+155.2230 	EXP 	text1: autoDraw = False
+155.2230 	EXP 	textbox: autoDraw = False
+155.2230 	EXP 	fixation: autoDraw = True
+155.3753 	DATA 	Mouse:  Left button up, pos=(1017,218)
+156.2073 	INFO 	Keyboard events cleared
+156.2072 	EXP 	polygon: autoDraw = True
+156.2240 	EXP 	fixation: autoDraw = False
+157.2268 	DATA 	Keypress: space
+157.2411 	EXP 	Device response: <KeyPress from None: t=157.22608579997905, value=space, duration=None>
+157.2576 	EXP 	fixation: autoDraw = False
+157.2576 	EXP 	polygon: autoDraw = False
+157.4082 	EXP 	Device response: <KeyPress from None: t=157.22608579997905, value=space, duration=0.16951450007036328>
+157.9253 	EXP 	Sound sound_1 reached end of file
+157.9409 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+158.2430 	EXP 	Sound sound_1 stopped
+158.2494 	EXP 	text1: autoDraw = True
+158.2494 	EXP 	textbox: autoDraw = True
+158.8258 	DATA 	Keypress: 8
+158.8286 	EXP 	Device response: <KeyPress from None: t=158.8233264000155, value=8, duration=None>
+158.9926 	EXP 	Device response: <KeyPress from None: t=158.8233264000155, value=8, duration=0.16719900001771748>
+159.2093 	DATA 	Keypress: space
+159.2124 	EXP 	Device response: <KeyPress from None: t=159.20540870004334, value=space, duration=None>
+159.3923 	EXP 	Device response: <KeyPress from None: t=159.20540870004334, value=space, duration=0.1755288999993354>
+159.9016 	DATA 	Mouse: Left button down, pos=(1017,218)
+159.9091 	EXP 	New trial (rep=1, index=11): <Trial 23 (11 in rep 1) data={'delay': np.float64(0.1), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 23, 'thisTrialN': 11, 'thisRepN': 1}>
+159.9248 	EXP 	text1: autoDraw = False
+159.9248 	EXP 	textbox: autoDraw = False
+159.9248 	EXP 	fixation: autoDraw = True
+160.0446 	DATA 	Mouse:  Left button up, pos=(1017,218)
+160.9085 	INFO 	Keyboard events cleared
+160.9085 	EXP 	polygon: autoDraw = True
+160.9253 	EXP 	fixation: autoDraw = False
+162.0443 	EXP 	Device response: <KeyPress from None: t=162.04393220006023, value=6, duration=None>
+162.0453 	DATA 	Keypress: 6
+162.2432 	EXP 	Device response: <KeyPress from None: t=162.04393220006023, value=6, duration=0.19104659999720752>
+162.7436 	EXP 	Device response: <KeyPress from None: t=162.7379439000506, value=space, duration=None>
+162.7457 	DATA 	Keypress: space
+162.7593 	EXP 	fixation: autoDraw = False
+162.7593 	EXP 	polygon: autoDraw = False
+162.8270 	EXP 	Sound sound_1 reached end of file
+162.8431 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+162.9264 	EXP 	Device response: <KeyPress from None: t=162.7379439000506, value=space, duration=0.18451239995192736>
+163.1448 	EXP 	Sound sound_1 stopped
+163.1573 	EXP 	text1: autoDraw = True
+163.1573 	EXP 	textbox: autoDraw = True
+163.5824 	DATA 	Keypress: 6
+163.5934 	EXP 	Device response: <KeyPress from None: t=163.58084780001082, value=6, duration=None>
+163.7446 	EXP 	Device response: <KeyPress from None: t=163.58084780001082, value=6, duration=0.15598280006088316>
+163.9974 	DATA 	Mouse: Left button down, pos=(1017,218)
+164.0103 	EXP 	New trial (rep=2, index=0): <Trial 24 (0 in rep 2) data={'delay': np.float64(0.4), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 24, 'thisTrialN': 0, 'thisRepN': 2}>
+164.0264 	EXP 	text1: autoDraw = False
+164.0264 	EXP 	textbox: autoDraw = False
+164.0264 	EXP 	fixation: autoDraw = True
+164.1785 	DATA 	Mouse:  Left button up, pos=(1017,218)
+165.0100 	INFO 	Keyboard events cleared
+165.0100 	EXP 	polygon: autoDraw = True
+165.0267 	EXP 	fixation: autoDraw = False
+165.3947 	EXP 	Device response: <KeyPress from None: t=165.38330270000733, value=6, duration=None>
+165.3959 	DATA 	Keypress: 6
+165.5780 	EXP 	Device response: <KeyPress from None: t=165.38330270000733, value=6, duration=0.18042119999881834>
+166.3440 	EXP 	Device response: <KeyPress from None: t=166.3385574000422, value=space, duration=None>
+166.3450 	DATA 	Keypress: space
+166.3606 	EXP 	fixation: autoDraw = False
+166.3606 	EXP 	polygon: autoDraw = False
+166.5445 	EXP 	Device response: <KeyPress from None: t=166.3385574000422, value=space, duration=0.1972342999652028>
+166.7284 	EXP 	Sound sound_1 reached end of file
+166.7445 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+167.0461 	EXP 	Sound sound_1 stopped
+167.0578 	EXP 	text1: autoDraw = True
+167.0578 	EXP 	textbox: autoDraw = True
+167.9453 	DATA 	Keypress: 6
+167.9479 	EXP 	Device response: <KeyPress from None: t=167.94153359998018, value=6, duration=None>
+168.1129 	EXP 	Device response: <KeyPress from None: t=167.94153359998018, value=6, duration=0.16173040005378425>
+168.5349 	DATA 	Mouse: Left button down, pos=(1017,218)
+168.5459 	EXP 	New trial (rep=2, index=1): <Trial 25 (1 in rep 2) data={'delay': np.float64(0.7), 'freq': np.int64(400), 'condition': 'unexp', 'thisN': 25, 'thisTrialN': 1, 'thisRepN': 2}>
+168.5614 	EXP 	text1: autoDraw = False
+168.5614 	EXP 	textbox: autoDraw = False
+168.5614 	EXP 	fixation: autoDraw = True
+168.6636 	DATA 	Mouse:  Left button up, pos=(1017,218)
+169.5452 	INFO 	Keyboard events cleared
+169.5451 	EXP 	polygon: autoDraw = True
+169.5618 	EXP 	fixation: autoDraw = False
+169.9991 	DATA 	Keypress: space
+170.0135 	EXP 	Device response: <KeyPress from None: t=169.99826000002213, value=space, duration=None>
+170.0295 	EXP 	fixation: autoDraw = False
+170.0295 	EXP 	polygon: autoDraw = False
+170.1793 	EXP 	Device response: <KeyPress from None: t=169.99826000002213, value=space, duration=0.1797604999737814>
+170.7131 	EXP 	Sound sound_1 reached end of file
+170.7293 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+171.0247 	EXP 	Sound sound_1 stopped
+171.0367 	EXP 	text1: autoDraw = True
+171.0367 	EXP 	textbox: autoDraw = True
+171.7963 	DATA 	Keypress: lctrl
+171.7966 	EXP 	Device response: <KeyPress from None: t=171.78862230002414, value=lctrl, duration=None>
+171.9300 	EXP 	Device response: <KeyPress from None: t=171.78862230002414, value=lctrl, duration=0.1295346999540925>
+172.0066 	DATA 	Keypress: 7
+172.0139 	EXP 	Device response: <KeyPress from None: t=172.00497320003342, value=7, duration=None>
+172.1972 	EXP 	Device response: <KeyPress from None: t=172.00497320003342, value=7, duration=0.18982279999181628>
+172.4972 	DATA 	Mouse: Left button down, pos=(1015,214)
+172.4978 	EXP 	New trial (rep=2, index=2): <Trial 26 (2 in rep 2) data={'delay': np.float64(0.1), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 26, 'thisTrialN': 2, 'thisRepN': 2}>
+172.5129 	EXP 	text1: autoDraw = False
+172.5129 	EXP 	textbox: autoDraw = False
+172.5129 	EXP 	fixation: autoDraw = True
+172.6496 	DATA 	Mouse:  Left button up, pos=(1015,214)
+173.4967 	INFO 	Keyboard events cleared
+173.4965 	EXP 	polygon: autoDraw = True
+173.5139 	EXP 	fixation: autoDraw = False
+174.1315 	EXP 	Device response: <KeyPress from None: t=174.11791240004823, value=space, duration=None>
+174.1343 	DATA 	Keypress: space
+174.1473 	EXP 	fixation: autoDraw = False
+174.1473 	EXP 	polygon: autoDraw = False
+174.2315 	EXP 	Sound sound_1 reached end of file
+174.2474 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+174.3806 	EXP 	Device response: <KeyPress from None: t=174.11791240004823, value=space, duration=0.24663710000459105>
+174.5454 	EXP 	Sound sound_1 stopped
+174.5535 	EXP 	text1: autoDraw = True
+174.5535 	EXP 	textbox: autoDraw = True
+175.5326 	DATA 	Keypress: 4
+175.5356 	EXP 	Device response: <KeyPress from None: t=175.52283060003538, value=4, duration=None>
+175.6477 	EXP 	Device response: <KeyPress from None: t=175.52283060003538, value=4, duration=0.10971660003997386>
+175.8819 	DATA 	Mouse: Left button down, pos=(1015,214)
+175.8827 	EXP 	New trial (rep=2, index=3): <Trial 27 (3 in rep 2) data={'delay': np.float64(0.1), 'freq': np.int64(400), 'condition': 'unexp', 'thisN': 27, 'thisTrialN': 3, 'thisRepN': 2}>
+175.8973 	EXP 	text1: autoDraw = False
+175.8973 	EXP 	textbox: autoDraw = False
+175.8973 	EXP 	fixation: autoDraw = True
+175.9997 	DATA 	Mouse:  Left button up, pos=(1015,214)
+176.8986 	INFO 	Keyboard events cleared
+176.8984 	EXP 	fixation: autoDraw = False
+176.8984 	EXP 	polygon: autoDraw = True
+177.4379 	DATA 	Keypress: space
+177.4491 	EXP 	Device response: <KeyPress from None: t=177.43568780005444, value=space, duration=None>
+177.4652 	EXP 	fixation: autoDraw = False
+177.4652 	EXP 	polygon: autoDraw = False
+177.5327 	EXP 	Sound sound_1 reached end of file
+177.5488 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+177.6163 	EXP 	Device response: <KeyPress from None: t=177.43568780005444, value=space, duration=0.1701233999338001>
+177.8479 	EXP 	Sound sound_1 stopped
+177.8610 	EXP 	text1: autoDraw = True
+177.8610 	EXP 	textbox: autoDraw = True
+178.5490 	DATA 	Keypress: 4
+178.5506 	EXP 	Device response: <KeyPress from None: t=178.54064300004393, value=4, duration=None>
+178.6849 	EXP 	Device response: <KeyPress from None: t=178.54064300004393, value=4, duration=0.14069769997149706>
+178.8871 	DATA 	Mouse: Left button down, pos=(1014,212)
+178.9002 	EXP 	New trial (rep=2, index=4): <Trial 28 (4 in rep 2) data={'delay': np.float64(0.7), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 28, 'thisTrialN': 4, 'thisRepN': 2}>
+178.9155 	EXP 	text1: autoDraw = False
+178.9155 	EXP 	textbox: autoDraw = False
+178.9155 	EXP 	fixation: autoDraw = True
+179.0349 	DATA 	Mouse:  Left button up, pos=(1014,212)
+179.9156 	INFO 	Keyboard events cleared
+179.9155 	EXP 	fixation: autoDraw = False
+179.9155 	EXP 	polygon: autoDraw = True
+180.7014 	EXP 	Device response: <KeyPress from None: t=180.70023229997605, value=space, duration=None>
+180.7040 	DATA 	Keypress: space
+180.7164 	EXP 	fixation: autoDraw = False
+180.7164 	EXP 	polygon: autoDraw = False
+180.9173 	EXP 	Device response: <KeyPress from None: t=180.70023229997605, value=space, duration=0.20193490001838654>
+181.3996 	EXP 	Sound sound_1 reached end of file
+181.4159 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+181.7171 	EXP 	Sound sound_1 stopped
+181.7280 	EXP 	text1: autoDraw = True
+181.7280 	EXP 	textbox: autoDraw = True
+183.1084 	DATA 	Keypress: 1
+183.1213 	EXP 	Device response: <KeyPress from None: t=183.10694640001748, value=1, duration=None>
+183.2866 	EXP 	Device response: <KeyPress from None: t=183.10694640001748, value=1, duration=0.16833570005837828>
+183.8530 	DATA 	Keypress: 0
+183.8685 	EXP 	Device response: <KeyPress from None: t=183.85269269999117, value=0, duration=None>
+183.9682 	EXP 	Device response: <KeyPress from None: t=183.85269269999117, value=0, duration=0.10430550004821271>
+184.1865 	DATA 	Mouse: Left button down, pos=(1010,204)
+184.1876 	EXP 	New trial (rep=2, index=5): <Trial 29 (5 in rep 2) data={'delay': np.float64(0.1), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 29, 'thisTrialN': 5, 'thisRepN': 2}>
+184.2006 	EXP 	text1: autoDraw = False
+184.2006 	EXP 	textbox: autoDraw = False
+184.2006 	EXP 	fixation: autoDraw = True
+184.3040 	DATA 	Mouse:  Left button up, pos=(1010,204)
+185.2014 	INFO 	Keyboard events cleared
+185.2013 	EXP 	fixation: autoDraw = False
+185.2013 	EXP 	polygon: autoDraw = True
+185.7526 	EXP 	Device response: <KeyPress from None: t=185.74164430005476, value=space, duration=None>
+185.7552 	DATA 	Keypress: space
+185.7682 	EXP 	fixation: autoDraw = False
+185.7682 	EXP 	polygon: autoDraw = False
+185.8518 	EXP 	Sound sound_1 reached end of file
+185.8678 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+185.9363 	EXP 	Device response: <KeyPress from None: t=185.74164430005476, value=space, duration=0.19422179996035993>
+186.1659 	EXP 	Sound sound_1 stopped
+186.1778 	EXP 	text1: autoDraw = True
+186.1778 	EXP 	textbox: autoDraw = True
+186.6187 	DATA 	Keypress: 6
+186.6200 	EXP 	Device response: <KeyPress from None: t=186.61274140002206, value=6, duration=None>
+186.7692 	EXP 	Device response: <KeyPress from None: t=186.61274140002206, value=6, duration=0.14806519995909184>
+186.9361 	DATA 	Mouse: Left button down, pos=(1010,204)
+186.9370 	EXP 	New trial (rep=2, index=6): <Trial 30 (6 in rep 2) data={'delay': np.float64(0.7), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 30, 'thisTrialN': 6, 'thisRepN': 2}>
+186.9517 	EXP 	text1: autoDraw = False
+186.9517 	EXP 	textbox: autoDraw = False
+186.9517 	EXP 	fixation: autoDraw = True
+187.0877 	DATA 	Mouse:  Left button up, pos=(1010,204)
+187.9522 	INFO 	Keyboard events cleared
+187.9521 	EXP 	fixation: autoDraw = False
+187.9521 	EXP 	polygon: autoDraw = True
+189.2361 	EXP 	Device response: <KeyPress from None: t=189.2334304000251, value=space, duration=None>
+189.2373 	DATA 	Keypress: space
+189.2523 	EXP 	fixation: autoDraw = False
+189.2523 	EXP 	polygon: autoDraw = False
+189.4193 	EXP 	Device response: <KeyPress from None: t=189.2334304000251, value=space, duration=0.18195610004477203>
+189.9199 	EXP 	Sound sound_1 reached end of file
+189.9363 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+190.2350 	EXP 	Sound sound_1 stopped
+190.2473 	EXP 	text1: autoDraw = True
+190.2473 	EXP 	textbox: autoDraw = True
+190.8733 	DATA 	Keypress: 4
+190.8870 	EXP 	Device response: <KeyPress from None: t=190.8708543999819, value=4, duration=None>
+191.0545 	EXP 	Device response: <KeyPress from None: t=190.8708543999819, value=4, duration=0.16809779999312013>
+191.2386 	DATA 	Mouse: Left button down, pos=(985,224)
+191.2396 	EXP 	New trial (rep=2, index=7): <Trial 31 (7 in rep 2) data={'delay': np.float64(0.7), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 31, 'thisTrialN': 7, 'thisRepN': 2}>
+191.2535 	EXP 	text1: autoDraw = False
+191.2535 	EXP 	textbox: autoDraw = False
+191.2535 	EXP 	fixation: autoDraw = True
+191.4056 	DATA 	Mouse:  Left button up, pos=(985,224)
+192.2537 	INFO 	Keyboard events cleared
+192.2536 	EXP 	fixation: autoDraw = False
+192.2536 	EXP 	polygon: autoDraw = True
+192.6545 	EXP 	Device response: <KeyPress from None: t=192.63980080001056, value=4, duration=None>
+192.6555 	DATA 	Keypress: 4
+192.8224 	EXP 	Device response: <KeyPress from None: t=192.63980080001056, value=4, duration=0.16779490001499653>
+193.0724 	EXP 	Device response: <KeyPress from None: t=193.06216540001333, value=space, duration=None>
+193.0748 	DATA 	Keypress: space
+193.0879 	EXP 	fixation: autoDraw = False
+193.0879 	EXP 	polygon: autoDraw = False
+193.2715 	EXP 	Device response: <KeyPress from None: t=193.06216540001333, value=space, duration=0.20879309996962547>
+193.7718 	EXP 	Sound sound_1 reached end of file
+193.7878 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+194.0862 	EXP 	Sound sound_1 stopped
+194.0987 	EXP 	text1: autoDraw = True
+194.0987 	EXP 	textbox: autoDraw = True
+194.5114 	DATA 	Keypress: 5
+194.5222 	EXP 	Device response: <KeyPress from None: t=194.511011900031, value=5, duration=None>
+194.7067 	EXP 	Device response: <KeyPress from None: t=194.511011900031, value=5, duration=0.18634809996001422>
+195.3440 	DATA 	Mouse: Left button down, pos=(962,221)
+195.3560 	EXP 	New trial (rep=2, index=8): <Trial 32 (8 in rep 2) data={'delay': np.float64(0.4), 'freq': np.int64(400), 'condition': 'unexp', 'thisN': 32, 'thisTrialN': 8, 'thisRepN': 2}>
+195.3720 	EXP 	text1: autoDraw = False
+195.3720 	EXP 	textbox: autoDraw = False
+195.3720 	EXP 	fixation: autoDraw = True
+195.4910 	DATA 	Mouse:  Left button up, pos=(962,221)
+196.3554 	INFO 	Keyboard events cleared
+196.3553 	EXP 	polygon: autoDraw = True
+196.3719 	EXP 	fixation: autoDraw = False
+197.1738 	EXP 	Device response: <KeyPress from None: t=197.16122770006768, value=space, duration=None>
+197.1763 	DATA 	Keypress: space
+197.1894 	EXP 	fixation: autoDraw = False
+197.1894 	EXP 	polygon: autoDraw = False
+197.3902 	EXP 	Device response: <KeyPress from None: t=197.16122770006768, value=space, duration=0.21452969999518245>
+197.5727 	EXP 	Sound sound_1 reached end of file
+197.5891 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+197.8860 	EXP 	Sound sound_1 stopped
+197.8983 	EXP 	text1: autoDraw = True
+197.8983 	EXP 	textbox: autoDraw = True
+198.4632 	DATA 	Keypress: 4
+198.4739 	EXP 	Device response: <KeyPress from None: t=198.4610907000024, value=4, duration=None>
+198.6262 	EXP 	Device response: <KeyPress from None: t=198.4610907000024, value=4, duration=0.16094510001130402>
+198.9782 	DATA 	Mouse: Left button down, pos=(966,222)
+198.9907 	EXP 	New trial (rep=2, index=9): <Trial 33 (9 in rep 2) data={'delay': np.float64(0.4), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 33, 'thisTrialN': 9, 'thisRepN': 2}>
+199.0061 	EXP 	text1: autoDraw = False
+199.0061 	EXP 	textbox: autoDraw = False
+199.0061 	EXP 	fixation: autoDraw = True
+199.0927 	DATA 	Mouse:  Left button up, pos=(967,222)
+199.9906 	INFO 	Keyboard events cleared
+199.9904 	EXP 	polygon: autoDraw = True
+200.0072 	EXP 	fixation: autoDraw = False
+201.6751 	DATA 	Keypress: space
+201.6908 	EXP 	Device response: <KeyPress from None: t=201.6748002000386, value=space, duration=None>
+201.7072 	EXP 	fixation: autoDraw = False
+201.7072 	EXP 	polygon: autoDraw = False
+201.8574 	EXP 	Device response: <KeyPress from None: t=201.6748002000386, value=space, duration=0.1760760999750346>
+202.0748 	EXP 	Sound sound_1 reached end of file
+202.0910 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+202.3882 	EXP 	Sound sound_1 stopped
+202.4011 	EXP 	text1: autoDraw = True
+202.4011 	EXP 	textbox: autoDraw = True
+203.5428 	DATA 	Keypress: 3
+203.5453 	EXP 	Device response: <KeyPress from None: t=203.53506110003218, value=3, duration=None>
+203.7098 	EXP 	Device response: <KeyPress from None: t=203.53506110003218, value=3, duration=0.1601172999944538>
+204.2594 	DATA 	Mouse: Left button down, pos=(967,222)
+204.2601 	EXP 	New trial (rep=2, index=10): <Trial 34 (10 in rep 2) data={'delay': np.float64(0.1), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 34, 'thisTrialN': 10, 'thisRepN': 2}>
+204.2752 	EXP 	text1: autoDraw = False
+204.2752 	EXP 	textbox: autoDraw = False
+204.2752 	EXP 	fixation: autoDraw = True
+204.4100 	DATA 	Mouse:  Left button up, pos=(967,222)
+205.2752 	INFO 	Keyboard events cleared
+205.2751 	EXP 	fixation: autoDraw = False
+205.2751 	EXP 	polygon: autoDraw = True
+205.7432 	EXP 	Device response: <KeyPress from None: t=205.73694450000767, value=space, duration=None>
+205.7441 	DATA 	Keypress: space
+205.7588 	EXP 	fixation: autoDraw = False
+205.7588 	EXP 	polygon: autoDraw = False
+205.8423 	EXP 	Sound sound_1 reached end of file
+205.8587 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+205.9261 	EXP 	Device response: <KeyPress from None: t=205.73694450000767, value=space, duration=0.18808920006267726>
+206.1561 	EXP 	Sound sound_1 stopped
+206.1679 	EXP 	text1: autoDraw = True
+206.1679 	EXP 	textbox: autoDraw = True
+206.7436 	DATA 	Keypress: 5
+206.7454 	EXP 	Device response: <KeyPress from None: t=206.73863090004306, value=5, duration=None>
+206.9477 	EXP 	Device response: <KeyPress from None: t=206.73863090004306, value=5, duration=0.19905509997624904>
+207.5453 	DATA 	Mouse: Left button down, pos=(967,222)
+207.5464 	EXP 	New trial (rep=2, index=11): <Trial 35 (11 in rep 2) data={'delay': np.float64(0.4), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 35, 'thisTrialN': 11, 'thisRepN': 2}>
+207.5595 	EXP 	text1: autoDraw = False
+207.5595 	EXP 	textbox: autoDraw = False
+207.5595 	EXP 	fixation: autoDraw = True
+207.6478 	DATA 	Mouse:  Left button up, pos=(969,221)
+208.5603 	INFO 	Keyboard events cleared
+208.5602 	EXP 	fixation: autoDraw = False
+208.5602 	EXP 	polygon: autoDraw = True
+209.4439 	EXP 	Device response: <KeyPress from None: t=209.43912720005028, value=space, duration=None>
+209.4450 	DATA 	Keypress: space
+209.4603 	EXP 	fixation: autoDraw = False
+209.4603 	EXP 	polygon: autoDraw = False
+209.6443 	EXP 	Device response: <KeyPress from None: t=209.43912720005028, value=space, duration=0.19792389997746795>
+209.8272 	EXP 	Sound sound_1 reached end of file
+209.8437 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+210.1469 	EXP 	Sound sound_1 stopped
+210.1546 	EXP 	text1: autoDraw = True
+210.1546 	EXP 	textbox: autoDraw = True
+210.6824 	DATA 	Keypress: 6
+210.6945 	EXP 	Device response: <KeyPress from None: t=210.6789068999933, value=6, duration=None>
+210.8618 	EXP 	Device response: <KeyPress from None: t=210.6789068999933, value=6, duration=0.17996460001450032>
+211.0618 	DATA 	Mouse: Left button down, pos=(969,220)
+211.0625 	EXP 	New trial (rep=3, index=0): <Trial 36 (0 in rep 3) data={'delay': np.float64(0.1), 'freq': np.int64(400), 'condition': 'unexp', 'thisN': 36, 'thisTrialN': 0, 'thisRepN': 3}>
+211.0778 	EXP 	text1: autoDraw = False
+211.0778 	EXP 	textbox: autoDraw = False
+211.0778 	EXP 	fixation: autoDraw = True
+211.1965 	DATA 	Mouse:  Left button up, pos=(969,220)
+212.0621 	INFO 	Keyboard events cleared
+212.0619 	EXP 	polygon: autoDraw = True
+212.0783 	EXP 	fixation: autoDraw = False
+213.6789 	EXP 	Device response: <KeyPress from None: t=213.6711378999753, value=4, duration=None>
+213.6804 	DATA 	Keypress: 4
+213.7788 	EXP 	Device response: <KeyPress from None: t=213.6711378999753, value=4, duration=0.10009040008299053>
+214.0959 	EXP 	Device response: <KeyPress from None: t=214.08921640005428, value=space, duration=None>
+214.0971 	DATA 	Keypress: space
+214.1120 	EXP 	fixation: autoDraw = False
+214.1120 	EXP 	polygon: autoDraw = False
+214.1791 	EXP 	Sound sound_1 reached end of file
+214.1955 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+214.2791 	EXP 	Device response: <KeyPress from None: t=214.08921640005428, value=space, duration=0.1813366999849677>
+214.4939 	EXP 	Sound sound_1 stopped
+214.5060 	EXP 	text1: autoDraw = True
+214.5060 	EXP 	textbox: autoDraw = True
+215.8865 	DATA 	Keypress: 6
+215.8966 	EXP 	Device response: <KeyPress from None: t=215.88347100000829, value=6, duration=None>
+216.0178 	EXP 	Device response: <KeyPress from None: t=215.88347100000829, value=6, duration=0.1286628000671044>
+216.4671 	DATA 	Mouse: Left button down, pos=(969,211)
+216.4681 	EXP 	New trial (rep=3, index=1): <Trial 37 (1 in rep 3) data={'delay': np.float64(0.7), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 37, 'thisTrialN': 1, 'thisRepN': 3}>
+216.4795 	EXP 	text1: autoDraw = False
+216.4795 	EXP 	textbox: autoDraw = False
+216.4795 	EXP 	fixation: autoDraw = True
+216.6162 	DATA 	Mouse:  Left button up, pos=(969,213)
+217.4802 	INFO 	Keyboard events cleared
+217.4802 	EXP 	fixation: autoDraw = False
+217.4802 	EXP 	polygon: autoDraw = True
+218.4476 	EXP 	Device response: <KeyPress from None: t=218.43753760005347, value=space, duration=None>
+218.4504 	DATA 	Keypress: space
+218.4635 	EXP 	fixation: autoDraw = False
+218.4635 	EXP 	polygon: autoDraw = False
+218.6481 	EXP 	Device response: <KeyPress from None: t=218.43753760005347, value=space, duration=0.20586919994093478>
+219.1307 	EXP 	Sound sound_1 reached end of file
+219.1471 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+219.4448 	EXP 	Sound sound_1 stopped
+219.4599 	EXP 	text1: autoDraw = True
+219.4599 	EXP 	textbox: autoDraw = True
+220.8656 	DATA 	Keypress: 7
+220.8670 	EXP 	Device response: <KeyPress from None: t=220.85647020000033, value=7, duration=None>
+220.9829 	EXP 	Device response: <KeyPress from None: t=220.85647020000033, value=7, duration=0.12034300004597753>
+221.2323 	DATA 	Mouse: Left button down, pos=(969,213)
+221.2329 	EXP 	New trial (rep=3, index=2): <Trial 38 (2 in rep 3) data={'delay': np.float64(0.1), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 38, 'thisTrialN': 2, 'thisRepN': 3}>
+221.2481 	EXP 	text1: autoDraw = False
+221.2481 	EXP 	textbox: autoDraw = False
+221.2481 	EXP 	fixation: autoDraw = True
+221.3334 	DATA 	Mouse:  Left button up, pos=(969,213)
+222.2319 	INFO 	Keyboard events cleared
+222.2317 	EXP 	polygon: autoDraw = True
+222.2486 	EXP 	fixation: autoDraw = False
+222.9823 	EXP 	Device response: <KeyPress from None: t=222.96868809999432, value=space, duration=None>
+222.9833 	DATA 	Keypress: space
+222.9987 	EXP 	fixation: autoDraw = False
+222.9987 	EXP 	polygon: autoDraw = False
+223.0656 	EXP 	Sound sound_1 reached end of file
+223.0821 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+223.1659 	EXP 	Device response: <KeyPress from None: t=222.96868809999432, value=space, duration=0.18650200008414686>
+223.3794 	EXP 	Sound sound_1 stopped
+223.3884 	EXP 	text1: autoDraw = True
+223.3884 	EXP 	textbox: autoDraw = True
+224.3835 	DATA 	Keypress: 5
+224.3854 	EXP 	Device response: <KeyPress from None: t=224.37855170003604, value=5, duration=None>
+224.4996 	EXP 	Device response: <KeyPress from None: t=224.37855170003604, value=5, duration=0.1059384000254795>
+227.1195 	DATA 	Mouse: Left button down, pos=(969,213)
+227.1210 	EXP 	New trial (rep=3, index=3): <Trial 39 (3 in rep 3) data={'delay': np.float64(0.4), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 39, 'thisTrialN': 3, 'thisRepN': 3}>
+227.1335 	EXP 	text1: autoDraw = False
+227.1335 	EXP 	textbox: autoDraw = False
+227.1335 	EXP 	fixation: autoDraw = True
+227.2689 	DATA 	Mouse:  Left button up, pos=(969,213)
+228.1345 	INFO 	Keyboard events cleared
+228.1344 	EXP 	fixation: autoDraw = False
+228.1344 	EXP 	polygon: autoDraw = True
+248.6592 	EXP 	Device response: <KeyPress from None: t=248.6455398000544, value=space, duration=None>
+248.6614 	DATA 	Keypress: space
+248.6754 	EXP 	fixation: autoDraw = False
+248.6754 	EXP 	polygon: autoDraw = False
+248.7928 	EXP 	Device response: <KeyPress from None: t=248.6455398000544, value=space, duration=0.14279870002064854>
+249.0423 	EXP 	Sound sound_1 reached end of file
+249.0586 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+249.3544 	EXP 	Sound sound_1 stopped
+249.3655 	EXP 	text1: autoDraw = True
+249.3655 	EXP 	textbox: autoDraw = True
+251.9102 	DATA 	Keypress: 4
+251.9114 	EXP 	Device response: <KeyPress from None: t=251.89852320007049, value=4, duration=None>
+252.0107 	EXP 	Device response: <KeyPress from None: t=251.89852320007049, value=4, duration=0.10400819999631494>
+254.1298 	DATA 	Mouse: Left button down, pos=(904,217)
+254.1308 	EXP 	New trial (rep=3, index=4): <Trial 40 (4 in rep 3) data={'delay': np.float64(0.7), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 40, 'thisTrialN': 4, 'thisRepN': 3}>
+254.1438 	EXP 	text1: autoDraw = False
+254.1438 	EXP 	textbox: autoDraw = False
+254.1438 	EXP 	fixation: autoDraw = True
+254.2634 	DATA 	Mouse:  Left button up, pos=(904,217)
+255.1446 	INFO 	Keyboard events cleared
+255.1445 	EXP 	fixation: autoDraw = False
+255.1445 	EXP 	polygon: autoDraw = True
+257.0129 	EXP 	Device response: <KeyPress from None: t=257.0033841000404, value=space, duration=None>
+257.0156 	DATA 	Keypress: space
+257.0285 	EXP 	fixation: autoDraw = False
+257.0285 	EXP 	polygon: autoDraw = False
+257.1454 	EXP 	Device response: <KeyPress from None: t=257.0033841000404, value=space, duration=0.14001159998588264>
+257.7124 	EXP 	Sound sound_1 reached end of file
+257.7285 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+258.0246 	EXP 	Sound sound_1 stopped
+258.0366 	EXP 	text1: autoDraw = True
+258.0366 	EXP 	textbox: autoDraw = True
+259.2820 	DATA 	Keypress: 6
+259.2851 	EXP 	Device response: <KeyPress from None: t=259.2727163999807, value=6, duration=None>
+259.4301 	EXP 	Device response: <KeyPress from None: t=259.2727163999807, value=6, duration=0.15643149998504668>
+259.9818 	DATA 	Mouse: Left button down, pos=(848,208)
+259.9824 	EXP 	New trial (rep=3, index=5): <Trial 41 (5 in rep 3) data={'delay': np.float64(0.1), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 41, 'thisTrialN': 5, 'thisRepN': 3}>
+259.9961 	EXP 	text1: autoDraw = False
+259.9961 	EXP 	textbox: autoDraw = False
+259.9961 	EXP 	fixation: autoDraw = True
+260.0810 	DATA 	Mouse:  Left button up, pos=(848,208)
+260.9968 	INFO 	Keyboard events cleared
+260.9967 	EXP 	fixation: autoDraw = False
+260.9967 	EXP 	polygon: autoDraw = True
+262.4974 	EXP 	Device response: <KeyPress from None: t=262.4906768000219, value=space, duration=None>
+262.4988 	DATA 	Keypress: space
+262.5137 	EXP 	fixation: autoDraw = False
+262.5137 	EXP 	polygon: autoDraw = False
+262.5808 	EXP 	Sound sound_1 reached end of file
+262.5970 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+262.6309 	EXP 	Device response: <KeyPress from None: t=262.4906768000219, value=space, duration=0.13827810005750507>
+262.8965 	EXP 	Sound sound_1 stopped
+262.9033 	EXP 	text1: autoDraw = True
+262.9033 	EXP 	textbox: autoDraw = True
+263.8148 	DATA 	Keypress: 7
+263.8165 	EXP 	Device response: <KeyPress from None: t=263.8064786000177, value=7, duration=None>
+263.9992 	EXP 	Device response: <KeyPress from None: t=263.8064786000177, value=7, duration=0.18211349996272475>
+264.1335 	DATA 	Mouse: Left button down, pos=(848,208)
+264.1347 	EXP 	New trial (rep=3, index=6): <Trial 42 (6 in rep 3) data={'delay': np.float64(0.7), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 42, 'thisTrialN': 6, 'thisRepN': 3}>
+264.1477 	EXP 	text1: autoDraw = False
+264.1477 	EXP 	textbox: autoDraw = False
+264.1477 	EXP 	fixation: autoDraw = True
+264.2169 	DATA 	Mouse:  Left button up, pos=(848,208)
+265.1491 	INFO 	Keyboard events cleared
+265.1488 	EXP 	fixation: autoDraw = False
+265.1488 	EXP 	polygon: autoDraw = True
+265.8986 	EXP 	Device response: <KeyPress from None: t=265.88840759999584, value=space, duration=None>
+265.8996 	DATA 	Keypress: space
+265.9149 	EXP 	fixation: autoDraw = False
+265.9149 	EXP 	polygon: autoDraw = False
+266.0654 	EXP 	Device response: <KeyPress from None: t=265.88840759999584, value=space, duration=0.17179990001022816>
+266.5823 	EXP 	Sound sound_1 reached end of file
+266.5985 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+266.8945 	EXP 	Sound sound_1 stopped
+266.9076 	EXP 	text1: autoDraw = True
+266.9076 	EXP 	textbox: autoDraw = True
+268.4008 	DATA 	Keypress: 1
+268.4037 	EXP 	Device response: <KeyPress from None: t=268.39471530006267, value=1, duration=None>
+268.5330 	EXP 	Device response: <KeyPress from None: t=268.39471530006267, value=1, duration=0.12803909997455776>
+269.1723 	DATA 	Keypress: 0
+269.1842 	EXP 	Device response: <KeyPress from None: t=269.1690071000485, value=0, duration=None>
+269.2671 	EXP 	Device response: <KeyPress from None: t=269.1690071000485, value=0, duration=0.0872533000074327>
+269.5871 	DATA 	Mouse: Left button down, pos=(848,208)
+269.6008 	EXP 	New trial (rep=3, index=7): <Trial 43 (7 in rep 3) data={'delay': np.float64(0.4), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 43, 'thisTrialN': 7, 'thisRepN': 3}>
+269.6166 	EXP 	text1: autoDraw = False
+269.6166 	EXP 	textbox: autoDraw = False
+269.6166 	EXP 	fixation: autoDraw = True
+269.7183 	DATA 	Mouse:  Left button up, pos=(848,208)
+270.6005 	INFO 	Keyboard events cleared
+270.6003 	EXP 	polygon: autoDraw = True
+270.6166 	EXP 	fixation: autoDraw = False
+272.1526 	EXP 	Device response: <KeyPress from None: t=272.1419985999819, value=space, duration=None>
+272.1549 	DATA 	Keypress: space
+272.1678 	EXP 	fixation: autoDraw = False
+272.1678 	EXP 	polygon: autoDraw = False
+272.3178 	EXP 	Device response: <KeyPress from None: t=272.1419985999819, value=space, duration=0.16928390006069094>
+272.5511 	EXP 	Sound sound_1 reached end of file
+272.5674 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+272.8663 	EXP 	Sound sound_1 stopped
+272.8757 	EXP 	text1: autoDraw = True
+272.8757 	EXP 	textbox: autoDraw = True
+273.3351 	DATA 	Keypress: 6
+273.3369 	EXP 	Device response: <KeyPress from None: t=273.3328996000346, value=6, duration=None>
+273.5020 	EXP 	Device response: <KeyPress from None: t=273.3328996000346, value=6, duration=0.15571209997870028>
+273.9695 	DATA 	Mouse: Left button down, pos=(848,208)
+273.9702 	EXP 	New trial (rep=3, index=8): <Trial 44 (8 in rep 3) data={'delay': np.float64(0.1), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 44, 'thisTrialN': 8, 'thisRepN': 3}>
+273.9848 	EXP 	text1: autoDraw = False
+273.9848 	EXP 	textbox: autoDraw = False
+273.9848 	EXP 	fixation: autoDraw = True
+274.1036 	DATA 	Mouse:  Left button up, pos=(848,208)
+274.9861 	INFO 	Keyboard events cleared
+274.9858 	EXP 	fixation: autoDraw = False
+274.9858 	EXP 	polygon: autoDraw = True
+275.3686 	EXP 	Device response: <KeyPress from None: t=275.3668045999948, value=space, duration=None>
+275.3697 	DATA 	Keypress: space
+275.3852 	EXP 	fixation: autoDraw = False
+275.3852 	EXP 	polygon: autoDraw = False
+275.4520 	EXP 	Sound sound_1 reached end of file
+275.4684 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+275.5353 	EXP 	Device response: <KeyPress from None: t=275.3668045999948, value=space, duration=0.15571930003352463>
+275.7642 	EXP 	Sound sound_1 stopped
+275.7766 	EXP 	text1: autoDraw = True
+275.7766 	EXP 	textbox: autoDraw = True
+276.1634 	DATA 	Keypress: 6
+276.1701 	EXP 	Device response: <KeyPress from None: t=276.16052590007894, value=6, duration=None>
+276.3364 	EXP 	Device response: <KeyPress from None: t=276.16052590007894, value=6, duration=0.16585039999336004>
+276.5706 	DATA 	Mouse: Left button down, pos=(848,208)
+276.5718 	EXP 	New trial (rep=3, index=9): <Trial 45 (9 in rep 3) data={'delay': np.float64(0.4), 'freq': np.int64(400), 'condition': 'unexp', 'thisN': 45, 'thisTrialN': 9, 'thisRepN': 3}>
+276.5855 	EXP 	text1: autoDraw = False
+276.5855 	EXP 	textbox: autoDraw = False
+276.5855 	EXP 	fixation: autoDraw = True
+276.7052 	DATA 	Mouse:  Left button up, pos=(848,208)
+277.5862 	INFO 	Keyboard events cleared
+277.5861 	EXP 	fixation: autoDraw = False
+277.5861 	EXP 	polygon: autoDraw = True
+278.0202 	EXP 	Device response: <KeyPress from None: t=278.00502819998655, value=6, duration=None>
+278.0213 	DATA 	Keypress: 6
+278.0864 	EXP 	Device response: <KeyPress from None: t=278.00502819998655, value=6, duration=0.0800667000003159>
+278.5038 	EXP 	Device response: <KeyPress from None: t=278.4966504999902, value=space, duration=None>
+278.5055 	DATA 	Keypress: space
+278.5200 	EXP 	fixation: autoDraw = False
+278.5200 	EXP 	polygon: autoDraw = False
+278.6875 	EXP 	Device response: <KeyPress from None: t=278.4966504999902, value=space, duration=0.1807291000150144>
+278.8882 	EXP 	Sound sound_1 reached end of file
+278.9041 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+279.2059 	EXP 	Sound sound_1 stopped
+279.2196 	EXP 	text1: autoDraw = True
+279.2196 	EXP 	textbox: autoDraw = True
+279.3544 	DATA 	Keypress: 6
+279.3556 	EXP 	Device response: <KeyPress from None: t=279.352912100032, value=6, duration=None>
+279.5212 	EXP 	Device response: <KeyPress from None: t=279.352912100032, value=6, duration=0.16342160000931472>
+279.8219 	DATA 	Mouse: Left button down, pos=(848,208)
+279.8225 	EXP 	New trial (rep=3, index=10): <Trial 46 (10 in rep 3) data={'delay': np.float64(0.7), 'freq': np.int64(400), 'condition': 'unexp', 'thisN': 46, 'thisTrialN': 10, 'thisRepN': 3}>
+279.8375 	EXP 	text1: autoDraw = False
+279.8375 	EXP 	textbox: autoDraw = False
+279.8375 	EXP 	fixation: autoDraw = True
+279.9564 	DATA 	Mouse:  Left button up, pos=(848,208)
+280.8374 	INFO 	Keyboard events cleared
+280.8373 	EXP 	fixation: autoDraw = False
+280.8373 	EXP 	polygon: autoDraw = True
+281.8944 	DATA 	Keypress: space
+281.9053 	EXP 	Device response: <KeyPress from None: t=281.8910670999903, value=space, duration=None>
+281.9221 	EXP 	fixation: autoDraw = False
+281.9221 	EXP 	polygon: autoDraw = False
+282.0880 	EXP 	Device response: <KeyPress from None: t=281.8910670999903, value=space, duration=0.18406720005441457>
+282.5550 	EXP 	Device response: <KeyPress from None: t=282.55266050004866, value=4, duration=None>
+282.5558 	DATA 	Keypress: 4
+282.5887 	EXP 	Sound sound_1 reached end of file
+282.6048 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+282.7060 	EXP 	Device response: <KeyPress from None: t=282.55266050004866, value=4, duration=0.13743659993633628>
+282.9048 	EXP 	Sound sound_1 stopped
+282.9178 	EXP 	text1: autoDraw = True
+282.9178 	EXP 	textbox: autoDraw = True
+283.6391 	DATA 	Keypress: 4
+283.6404 	EXP 	Device response: <KeyPress from None: t=283.638473500032, value=4, duration=None>
+283.8057 	EXP 	Device response: <KeyPress from None: t=283.638473500032, value=4, duration=0.15730079996865243>
+284.0081 	DATA 	Mouse: Left button down, pos=(848,208)
+284.0095 	EXP 	New trial (rep=3, index=11): <Trial 47 (11 in rep 3) data={'delay': np.float64(0.4), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 47, 'thisTrialN': 11, 'thisRepN': 3}>
+284.0221 	EXP 	text1: autoDraw = False
+284.0221 	EXP 	textbox: autoDraw = False
+284.0221 	EXP 	fixation: autoDraw = True
+284.1414 	DATA 	Mouse:  Left button up, pos=(848,208)
+285.0222 	INFO 	Keyboard events cleared
+285.0221 	EXP 	fixation: autoDraw = False
+285.0221 	EXP 	polygon: autoDraw = True
+286.4896 	EXP 	Device response: <KeyPress from None: t=286.4886776000494, value=space, duration=None>
+286.4909 	DATA 	Keypress: space
+286.5060 	EXP 	fixation: autoDraw = False
+286.5060 	EXP 	polygon: autoDraw = False
+286.6912 	EXP 	Device response: <KeyPress from None: t=286.4886776000494, value=space, duration=0.18753769993782043>
+286.8732 	EXP 	Sound sound_1 reached end of file
+286.8896 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+287.1863 	EXP 	Sound sound_1 stopped
+287.1995 	EXP 	text1: autoDraw = True
+287.1995 	EXP 	textbox: autoDraw = True
+287.4594 	DATA 	Keypress: 5
+287.4624 	EXP 	Device response: <KeyPress from None: t=287.44898550002836, value=5, duration=None>
+287.6241 	EXP 	Device response: <KeyPress from None: t=287.44898550002836, value=5, duration=0.16118079994339496>
+287.9418 	DATA 	Mouse: Left button down, pos=(848,208)
+287.9430 	EXP 	New trial (rep=4, index=0): <Trial 48 (0 in rep 4) data={'delay': np.float64(0.7), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 48, 'thisTrialN': 0, 'thisRepN': 4}>
+287.9567 	EXP 	text1: autoDraw = False
+287.9567 	EXP 	textbox: autoDraw = False
+287.9567 	EXP 	fixation: autoDraw = True
+288.0933 	DATA 	Mouse:  Left button up, pos=(848,208)
+288.9575 	INFO 	Keyboard events cleared
+288.9574 	EXP 	fixation: autoDraw = False
+288.9574 	EXP 	polygon: autoDraw = True
+289.9411 	EXP 	Device response: <KeyPress from None: t=289.92630320007447, value=space, duration=None>
+289.9424 	DATA 	Keypress: space
+289.9580 	EXP 	fixation: autoDraw = False
+289.9580 	EXP 	polygon: autoDraw = False
+290.1242 	EXP 	Device response: <KeyPress from None: t=289.92630320007447, value=space, duration=0.18800669990014285>
+290.6252 	EXP 	Sound sound_1 reached end of file
+290.6414 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+290.9400 	EXP 	Sound sound_1 stopped
+290.9528 	EXP 	text1: autoDraw = True
+290.9528 	EXP 	textbox: autoDraw = True
+291.3667 	DATA 	Keypress: 5
+291.3751 	EXP 	Device response: <KeyPress from None: t=291.36349290004, value=5, duration=None>
+291.5268 	EXP 	Device response: <KeyPress from None: t=291.36349290004, value=5, duration=0.15571750001981854>
+291.8097 	DATA 	Mouse: Left button down, pos=(847,208)
+291.8102 	EXP 	New trial (rep=4, index=1): <Trial 49 (1 in rep 4) data={'delay': np.float64(0.4), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 49, 'thisTrialN': 1, 'thisRepN': 4}>
+291.8248 	EXP 	text1: autoDraw = False
+291.8248 	EXP 	textbox: autoDraw = False
+291.8248 	EXP 	fixation: autoDraw = True
+291.9267 	DATA 	Mouse:  Left button up, pos=(847,208)
+292.8253 	INFO 	Keyboard events cleared
+292.8252 	EXP 	fixation: autoDraw = False
+292.8252 	EXP 	polygon: autoDraw = True
+294.5262 	EXP 	Device response: <KeyPress from None: t=294.52269790007267, value=space, duration=None>
+294.5279 	DATA 	Keypress: space
+294.5424 	EXP 	fixation: autoDraw = False
+294.5424 	EXP 	polygon: autoDraw = False
+294.7265 	EXP 	Device response: <KeyPress from None: t=294.52269790007267, value=space, duration=0.20183289994020015>
+294.9103 	EXP 	Sound sound_1 reached end of file
+294.9264 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+295.2231 	EXP 	Sound sound_1 stopped
+295.2326 	EXP 	text1: autoDraw = True
+295.2326 	EXP 	textbox: autoDraw = True
+295.3276 	DATA 	Keypress: 5
+295.3302 	EXP 	Device response: <KeyPress from None: t=295.3251352000516, value=5, duration=None>
+295.4940 	EXP 	Device response: <KeyPress from None: t=295.3251352000516, value=5, duration=0.15189640002790838>
+295.8646 	DATA 	Mouse: Left button down, pos=(847,208)
+295.8773 	EXP 	New trial (rep=4, index=2): <Trial 50 (2 in rep 4) data={'delay': np.float64(0.1), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 50, 'thisTrialN': 2, 'thisRepN': 4}>
+295.8933 	EXP 	text1: autoDraw = False
+295.8933 	EXP 	textbox: autoDraw = False
+295.8933 	EXP 	fixation: autoDraw = True
+295.9781 	DATA 	Mouse:  Left button up, pos=(847,208)
+296.8770 	INFO 	Keyboard events cleared
+296.8769 	EXP 	polygon: autoDraw = True
+296.8933 	EXP 	fixation: autoDraw = False
+298.1447 	EXP 	Device response: <KeyPress from None: t=298.1392341000028, value=space, duration=None>
+298.1468 	DATA 	Keypress: space
+298.1615 	EXP 	fixation: autoDraw = False
+298.1615 	EXP 	polygon: autoDraw = False
+298.2282 	EXP 	Sound sound_1 reached end of file
+298.2441 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+298.4119 	EXP 	Device response: <KeyPress from None: t=298.1392341000028, value=space, duration=0.25701739999931306>
+298.5424 	EXP 	Sound sound_1 stopped
+298.5570 	EXP 	text1: autoDraw = True
+298.5570 	EXP 	textbox: autoDraw = True
+299.0281 	DATA 	Keypress: 4
+299.0294 	EXP 	Device response: <KeyPress from None: t=299.02647819998674, value=4, duration=None>
+299.1804 	EXP 	Device response: <KeyPress from None: t=299.02647819998674, value=4, duration=0.14215169998351485>
+299.3119 	DATA 	Mouse: Left button down, pos=(847,208)
+299.3125 	EXP 	New trial (rep=4, index=3): <Trial 51 (3 in rep 4) data={'delay': np.float64(0.7), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 51, 'thisTrialN': 3, 'thisRepN': 4}>
+299.3276 	EXP 	text1: autoDraw = False
+299.3276 	EXP 	textbox: autoDraw = False
+299.3276 	EXP 	fixation: autoDraw = True
+299.4468 	DATA 	Mouse:  Left button up, pos=(847,208)
+300.3283 	INFO 	Keyboard events cleared
+300.3282 	EXP 	fixation: autoDraw = False
+300.3282 	EXP 	polygon: autoDraw = True
+301.2962 	EXP 	Device response: <KeyPress from None: t=301.2938307999866, value=space, duration=None>
+301.2982 	DATA 	Keypress: space
+301.3118 	EXP 	fixation: autoDraw = False
+301.3118 	EXP 	polygon: autoDraw = False
+301.4790 	EXP 	Device response: <KeyPress from None: t=301.2938307999866, value=space, duration=0.17533530003856868>
+301.9796 	EXP 	Sound sound_1 reached end of file
+301.9958 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+302.2933 	EXP 	Sound sound_1 stopped
+302.3055 	EXP 	text1: autoDraw = True
+302.3055 	EXP 	textbox: autoDraw = True
+302.9306 	DATA 	Mouse: Left button down, pos=(847,208)
+302.9313 	EXP 	New trial (rep=4, index=4): <Trial 52 (4 in rep 4) data={'delay': np.float64(0.4), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 52, 'thisTrialN': 4, 'thisRepN': 4}>
+302.9458 	EXP 	text1: autoDraw = False
+302.9458 	EXP 	textbox: autoDraw = False
+302.9458 	EXP 	fixation: autoDraw = True
+303.0644 	DATA 	Mouse:  Left button up, pos=(847,208)
+303.9472 	INFO 	Keyboard events cleared
+303.9469 	EXP 	fixation: autoDraw = False
+303.9469 	EXP 	polygon: autoDraw = True
+306.0146 	EXP 	Device response: <KeyPress from None: t=306.00321200001054, value=space, duration=None>
+306.0169 	DATA 	Keypress: space
+306.0309 	EXP 	fixation: autoDraw = False
+306.0309 	EXP 	polygon: autoDraw = False
+306.1972 	EXP 	Device response: <KeyPress from None: t=306.00321200001054, value=space, duration=0.17961640004068613>
+306.4140 	EXP 	Sound sound_1 reached end of file
+306.4303 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+306.7259 	EXP 	Sound sound_1 stopped
+306.7397 	EXP 	text1: autoDraw = True
+306.7397 	EXP 	textbox: autoDraw = True
+310.9199 	DATA 	Keypress: 8
+310.9326 	EXP 	Device response: <KeyPress from None: t=310.91654870007187, value=8, duration=None>
+311.0329 	EXP 	Device response: <KeyPress from None: t=310.91654870007187, value=8, duration=0.11436409992165864>
+311.5015 	DATA 	Mouse: Left button down, pos=(847,208)
+311.5025 	EXP 	New trial (rep=4, index=5): <Trial 53 (5 in rep 4) data={'delay': np.float64(0.1), 'freq': np.int64(400), 'condition': 'unexp', 'thisN': 53, 'thisTrialN': 5, 'thisRepN': 4}>
+311.5157 	EXP 	text1: autoDraw = False
+311.5157 	EXP 	textbox: autoDraw = False
+311.5157 	EXP 	fixation: autoDraw = True
+311.6682 	DATA 	Mouse:  Left button up, pos=(847,208)
+312.5162 	INFO 	Keyboard events cleared
+312.5161 	EXP 	fixation: autoDraw = False
+312.5161 	EXP 	polygon: autoDraw = True
+472.4269 	EXP 	Device response: <KeyPress from None: t=472.4237868000055, value=space, duration=None>
+472.4284 	DATA 	Keypress: space
+472.4431 	EXP 	fixation: autoDraw = False
+472.4431 	EXP 	polygon: autoDraw = False
+472.5102 	EXP 	Sound sound_1 reached end of file
+472.5266 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+472.5605 	EXP 	Device response: <KeyPress from None: t=472.4237868000055, value=space, duration=0.12843979999888688>
+472.8249 	EXP 	Sound sound_1 stopped
+472.8338 	EXP 	text1: autoDraw = True
+472.8338 	EXP 	textbox: autoDraw = True
+474.2949 	DATA 	Keypress: 5
+474.2974 	EXP 	Device response: <KeyPress from None: t=474.28996299998835, value=5, duration=None>
+474.4792 	EXP 	Device response: <KeyPress from None: t=474.28996299998835, value=5, duration=0.18213530001230538>
+508.4419 	DATA 	Mouse: Left button down, pos=(838,243)
+508.4427 	EXP 	New trial (rep=4, index=6): <Trial 54 (6 in rep 4) data={'delay': np.float64(0.1), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 54, 'thisTrialN': 6, 'thisRepN': 4}>
+508.4569 	EXP 	text1: autoDraw = False
+508.4569 	EXP 	textbox: autoDraw = False
+508.4569 	EXP 	fixation: autoDraw = True
+508.5586 	DATA 	Mouse:  Left button up, pos=(838,243)
+509.4582 	INFO 	Keyboard events cleared
+509.4580 	EXP 	fixation: autoDraw = False
+509.4580 	EXP 	polygon: autoDraw = True
+511.1582 	EXP 	Device response: <KeyPress from None: t=511.1518480000086, value=space, duration=None>
+511.1594 	DATA 	Keypress: space
+511.1745 	EXP 	fixation: autoDraw = False
+511.1745 	EXP 	polygon: autoDraw = False
+511.2415 	EXP 	Sound sound_1 reached end of file
+511.2578 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+511.3414 	EXP 	Device response: <KeyPress from None: t=511.1518480000086, value=space, duration=0.17586940003093332>
+511.5524 	EXP 	Sound sound_1 stopped
+511.5648 	EXP 	text1: autoDraw = True
+511.5648 	EXP 	textbox: autoDraw = True
+512.8637 	DATA 	Keypress: 5
+512.8759 	EXP 	Device response: <KeyPress from None: t=512.8618289000588, value=5, duration=None>
+513.0091 	EXP 	Device response: <KeyPress from None: t=512.8618289000588, value=5, duration=0.1318298999685794>
+513.2634 	DATA 	Mouse: Left button down, pos=(838,243)
+513.2769 	EXP 	New trial (rep=4, index=7): <Trial 55 (7 in rep 4) data={'delay': np.float64(0.7), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 55, 'thisTrialN': 7, 'thisRepN': 4}>
+513.2922 	EXP 	text1: autoDraw = False
+513.2922 	EXP 	textbox: autoDraw = False
+513.2922 	EXP 	fixation: autoDraw = True
+513.3781 	DATA 	Mouse:  Left button up, pos=(838,243)
+514.2762 	INFO 	Keyboard events cleared
+514.2760 	EXP 	polygon: autoDraw = True
+514.2927 	EXP 	fixation: autoDraw = False
+515.5768 	EXP 	Device response: <KeyPress from None: t=515.5678352999967, value=space, duration=None>
+515.5781 	DATA 	Keypress: space
+515.5927 	EXP 	fixation: autoDraw = False
+515.5927 	EXP 	polygon: autoDraw = False
+515.7101 	EXP 	Device response: <KeyPress from None: t=515.5678352999967, value=space, duration=0.14082249999046326>
+516.2614 	EXP 	Sound sound_1 reached end of file
+516.2771 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+516.5724 	EXP 	Sound sound_1 stopped
+516.5836 	EXP 	text1: autoDraw = True
+516.5836 	EXP 	textbox: autoDraw = True
+516.9445 	DATA 	Keypress: 7
+516.9458 	EXP 	Device response: <KeyPress from None: t=516.9377356000477, value=7, duration=None>
+517.0949 	EXP 	Device response: <KeyPress from None: t=516.9377356000477, value=7, duration=0.1451897999504581>
+517.7995 	DATA 	Mouse: Left button down, pos=(887,241)
+517.8119 	EXP 	New trial (rep=4, index=8): <Trial 56 (8 in rep 4) data={'delay': np.float64(0.4), 'freq': np.int64(400), 'condition': 'unexp', 'thisN': 56, 'thisTrialN': 8, 'thisRepN': 4}>
+517.8274 	EXP 	text1: autoDraw = False
+517.8274 	EXP 	textbox: autoDraw = False
+517.8274 	EXP 	fixation: autoDraw = True
+517.8795 	DATA 	Mouse:  Left button up, pos=(887,241)
+518.8110 	INFO 	Keyboard events cleared
+518.8109 	EXP 	polygon: autoDraw = True
+518.8274 	EXP 	fixation: autoDraw = False
+519.5950 	EXP 	Device response: <KeyPress from None: t=519.5856922999956, value=space, duration=None>
+519.5960 	DATA 	Keypress: space
+519.6111 	EXP 	fixation: autoDraw = False
+519.6111 	EXP 	polygon: autoDraw = False
+519.7286 	EXP 	Device response: <KeyPress from None: t=519.5856922999956, value=space, duration=0.13865980005357414>
+519.9782 	EXP 	Sound sound_1 reached end of file
+519.9946 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+520.2927 	EXP 	Sound sound_1 stopped
+520.3047 	EXP 	text1: autoDraw = True
+520.3047 	EXP 	textbox: autoDraw = True
+521.7224 	DATA 	Keypress: 1
+521.7292 	EXP 	Device response: <KeyPress from None: t=521.7187706000404, value=1, duration=None>
+521.8481 	EXP 	Device response: <KeyPress from None: t=521.7187706000404, value=1, duration=0.11954410001635551>
+522.2486 	DATA 	Keypress: 0
+522.2628 	EXP 	Device response: <KeyPress from None: t=522.247444299981, value=0, duration=None>
+522.3963 	EXP 	Device response: <KeyPress from None: t=522.247444299981, value=0, duration=0.13817120005842298>
+525.7146 	DATA 	Mouse: Left button down, pos=(887,241)
+525.7152 	EXP 	New trial (rep=4, index=9): <Trial 57 (9 in rep 4) data={'delay': np.float64(0.1), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 57, 'thisTrialN': 9, 'thisRepN': 4}>
+525.7304 	EXP 	text1: autoDraw = False
+525.7304 	EXP 	textbox: autoDraw = False
+525.7304 	EXP 	fixation: autoDraw = True
+525.8490 	DATA 	Mouse:  Left button up, pos=(887,241)
+526.7306 	INFO 	Keyboard events cleared
+526.7305 	EXP 	fixation: autoDraw = False
+526.7305 	EXP 	polygon: autoDraw = True
+593.6561 	EXP 	Device response: <KeyPress from None: t=593.6473584000487, value=space, duration=None>
+593.6572 	DATA 	Keypress: space
+593.6726 	EXP 	fixation: autoDraw = False
+593.6726 	EXP 	polygon: autoDraw = False
+593.7394 	EXP 	Sound sound_1 reached end of file
+593.7559 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+593.7728 	EXP 	Device response: <KeyPress from None: t=593.6473584000487, value=space, duration=0.12445979996118695>
+594.0536 	EXP 	Sound sound_1 stopped
+594.0678 	EXP 	text1: autoDraw = True
+594.0678 	EXP 	textbox: autoDraw = True
+622.5747 	DATA 	Keypress: left
+622.5848 	EXP 	Device response: <KeyPress from None: t=622.5720981999766, value=num_4, duration=None>
+622.6677 	EXP 	Device response: <KeyPress from None: t=622.5720981999766, value=num_4, duration=0.09137010003905743>
+622.7691 	EXP 	Device response: <KeyPress from None: t=622.7634606000502, value=num_5, duration=None>
+622.8681 	EXP 	Device response: <KeyPress from None: t=622.7634606000502, value=num_5, duration=0.0958331999136135>
+622.9345 	DATA 	Keypress: home
+622.9349 	EXP 	Device response: <KeyPress from None: t=622.9312047000276, value=num_7, duration=None>
+623.0508 	EXP 	Device response: <KeyPress from None: t=622.9312047000276, value=num_7, duration=0.10618270002305508>
+626.2781 	DATA 	Keypress: left
+626.2862 	EXP 	Device response: <KeyPress from None: t=626.2745831999928, value=num_4, duration=None>
+626.3865 	EXP 	Device response: <KeyPress from None: t=626.2745831999928, value=num_4, duration=0.09670180000830442>
+626.4857 	EXP 	Device response: <KeyPress from None: t=626.4714366999688, value=num_5, duration=None>
+626.5866 	EXP 	Device response: <KeyPress from None: t=626.4714366999688, value=num_5, duration=0.11175979999825358>
+626.6859 	DATA 	Keypress: home
+626.6866 	EXP 	Device response: <KeyPress from None: t=626.6804082000162, value=num_7, duration=None>
+626.8035 	EXP 	Device response: <KeyPress from None: t=626.6804082000162, value=num_7, duration=0.11879380000755191>
+627.3440 	DATA 	Keypress: left
+627.3533 	EXP 	Device response: <KeyPress from None: t=627.343617400038, value=num_4, duration=None>
+627.4531 	EXP 	Device response: <KeyPress from None: t=627.343617400038, value=num_4, duration=0.09992619999684393>
+627.5541 	EXP 	Device response: <KeyPress from None: t=627.5456956999842, value=num_5, duration=None>
+627.6541 	EXP 	Device response: <KeyPress from None: t=627.5456956999842, value=num_5, duration=0.10401570005342364>
+627.7262 	DATA 	Keypress: home
+627.7363 	EXP 	Device response: <KeyPress from None: t=627.7253437000327, value=num_7, duration=None>
+627.8547 	EXP 	Device response: <KeyPress from None: t=627.7253437000327, value=num_7, duration=0.12452279997523874>
+629.2043 	DATA 	Keypress: left
+629.2051 	EXP 	Device response: <KeyPress from None: t=629.1987609000644, value=num_4, duration=None>
+629.2869 	EXP 	Device response: <KeyPress from None: t=629.1987609000644, value=num_4, duration=0.07275049993768334>
+629.3731 	EXP 	Device response: <KeyPress from None: t=629.3640701000113, value=num_5, duration=None>
+629.4538 	EXP 	Device response: <KeyPress from None: t=629.3640701000113, value=num_5, duration=0.07902689999900758>
+629.5385 	DATA 	Keypress: home
+629.5400 	EXP 	Device response: <KeyPress from None: t=629.5356847000076, value=num_7, duration=None>
+629.6052 	EXP 	Device response: <KeyPress from None: t=629.5356847000076, value=num_7, duration=0.06763379997573793>
+634.9589 	DATA 	Keypress: numlock
+635.0728 	DATA 	Keypress: numlock
+637.5941 	DATA 	Keypress: left
+637.5953 	EXP 	Device response: <KeyPress from None: t=637.5877822000766, value=num_4, duration=None>
+637.6928 	EXP 	Device response: <KeyPress from None: t=637.5877822000766, value=num_4, duration=0.09161149989813566>
+637.7592 	EXP 	Device response: <KeyPress from None: t=637.7469629000407, value=num_5, duration=None>
+637.8598 	EXP 	Device response: <KeyPress from None: t=637.7469629000407, value=num_5, duration=0.10842109995428473>
+637.9493 	DATA 	Keypress: home
+637.9597 	EXP 	Device response: <KeyPress from None: t=637.947308300063, value=num_7, duration=None>
+638.0436 	EXP 	Device response: <KeyPress from None: t=637.947308300063, value=num_7, duration=0.08069179998710752>
+640.3296 	DATA 	Keypress: 2
+640.3412 	EXP 	Device response: <KeyPress from None: t=640.3254411000526, value=2, duration=None>
+640.5245 	EXP 	Device response: <KeyPress from None: t=640.3254411000526, value=2, duration=0.18533240002579987>
+641.4248 	DATA 	Keypress: 3
+641.4262 	EXP 	Device response: <KeyPress from None: t=641.4115151000442, value=3, duration=None>
+641.5769 	EXP 	Device response: <KeyPress from None: t=641.4115151000442, value=3, duration=0.15600359998643398>
+644.8634 	DATA 	Keypress: 9
+644.8770 	EXP 	Device response: <KeyPress from None: t=644.8602129999781, value=9, duration=None>
+644.9611 	EXP 	Device response: <KeyPress from None: t=644.8602129999781, value=9, duration=0.09169930010102689>
+646.1849 	DATA 	Keypress: return
+646.1933 	EXP 	Device response: <KeyPress from None: t=646.1839431000408, value=return, duration=None>
+646.2962 	EXP 	Device response: <KeyPress from None: t=646.1839431000408, value=return, duration=0.09976360003929585>
+648.4466 	DATA 	Mouse: Left button down, pos=(963,243)
+648.4478 	EXP 	New trial (rep=4, index=10): <Trial 58 (10 in rep 4) data={'delay': np.float64(0.4), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 58, 'thisTrialN': 10, 'thisRepN': 4}>
+648.4602 	EXP 	text1: autoDraw = False
+648.4602 	EXP 	textbox: autoDraw = False
+648.4602 	EXP 	fixation: autoDraw = True
+648.5458 	DATA 	Mouse:  Left button up, pos=(963,243)
+649.4607 	INFO 	Keyboard events cleared
+649.4606 	EXP 	fixation: autoDraw = False
+649.4606 	EXP 	polygon: autoDraw = True
+652.7126 	EXP 	Device response: <KeyPress from None: t=652.7035344999749, value=space, duration=None>
+652.7148 	DATA 	Keypress: space
+652.7287 	EXP 	fixation: autoDraw = False
+652.7287 	EXP 	polygon: autoDraw = False
+652.8122 	EXP 	Device response: <KeyPress from None: t=652.7035344999749, value=space, duration=0.09679540002252907>
+653.0966 	EXP 	Sound sound_1 reached end of file
+653.1125 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+653.4125 	EXP 	Sound sound_1 stopped
+653.4249 	EXP 	text1: autoDraw = True
+653.4249 	EXP 	textbox: autoDraw = True
+656.6009 	DATA 	Keypress: 6
+656.6135 	EXP 	Device response: <KeyPress from None: t=656.5990354999667, value=6, duration=None>
+656.7470 	EXP 	Device response: <KeyPress from None: t=656.5990354999667, value=6, duration=0.13236050005070865>
+656.9975 	DATA 	Keypress: 7
+657.0005 	EXP 	Device response: <KeyPress from None: t=656.9894428000553, value=7, duration=None>
+657.0995 	EXP 	Device response: <KeyPress from None: t=656.9894428000553, value=7, duration=0.10474069998599589>
+658.6045 	DATA 	Keypress: 4
+658.6147 	EXP 	Device response: <KeyPress from None: t=658.6021364000626, value=4, duration=None>
+658.7147 	EXP 	Device response: <KeyPress from None: t=658.6021364000626, value=4, duration=0.09847379999700934>
+660.1493 	DATA 	Keypress: return
+660.1521 	EXP 	Device response: <KeyPress from None: t=660.1418891000794, value=return, duration=None>
+660.2325 	EXP 	Device response: <KeyPress from None: t=660.1418891000794, value=return, duration=0.075953199993819>
+662.4167 	DATA 	Keypress: space
+662.4198 	EXP 	Device response: <KeyPress from None: t=662.4138909999747, value=space, duration=None>
+662.5832 	EXP 	Device response: <KeyPress from None: t=662.4138909999747, value=space, duration=0.15609730000142008>
+662.7579 	DATA 	Keypress: space
+662.7662 	EXP 	Device response: <KeyPress from None: t=662.7572237000568, value=space, duration=None>
+662.9029 	EXP 	Device response: <KeyPress from None: t=662.7572237000568, value=space, duration=0.13445959996897727>
+663.8503 	DATA 	Mouse: Left button down, pos=(963,243)
+663.8511 	EXP 	New trial (rep=4, index=11): <Trial 59 (11 in rep 4) data={'delay': np.float64(0.7), 'freq': np.int64(400), 'condition': 'unexp', 'thisN': 59, 'thisTrialN': 11, 'thisRepN': 4}>
+663.8658 	EXP 	text1: autoDraw = False
+663.8658 	EXP 	textbox: autoDraw = False
+663.8658 	EXP 	fixation: autoDraw = True
+663.9851 	DATA 	Mouse:  Left button up, pos=(963,243)
+664.8666 	INFO 	Keyboard events cleared
+664.8664 	EXP 	fixation: autoDraw = False
+664.8664 	EXP 	polygon: autoDraw = True
+667.1542 	DATA 	Keypress: space
+667.1681 	EXP 	Device response: <KeyPress from None: t=667.1528128000209, value=space, duration=None>
+667.1841 	EXP 	fixation: autoDraw = False
+667.1841 	EXP 	polygon: autoDraw = False
+667.3187 	EXP 	Device response: <KeyPress from None: t=667.1528128000209, value=space, duration=0.15070170001126826>
+667.8676 	EXP 	Sound sound_1 reached end of file
+667.8840 	EXP 	Playing sound sound_1 on speaker Speaker (2- Realtek(R) Audio)
+668.1847 	EXP 	Sound sound_1 stopped
+668.1985 	EXP 	text1: autoDraw = True
+668.1985 	EXP 	textbox: autoDraw = True
+673.7443 	DATA 	Keypress: 6
+673.7536 	EXP 	Device response: <KeyPress from None: t=673.739817099995, value=6, duration=None>
+673.8382 	EXP 	Device response: <KeyPress from None: t=673.739817099995, value=6, duration=0.09189599996898323>
+674.2205 	DATA 	Keypress: 7
+674.2227 	EXP 	Device response: <KeyPress from None: t=674.2169664000394, value=7, duration=None>
+674.3373 	EXP 	Device response: <KeyPress from None: t=674.2169664000394, value=7, duration=0.10473399993497878>
+674.5710 	DATA 	Keypress: 5
+674.5729 	EXP 	Device response: <KeyPress from None: t=674.5629137000069, value=5, duration=None>
+674.7039 	EXP 	Device response: <KeyPress from None: t=674.5629137000069, value=5, duration=0.12816790002398193>
+677.2404 	DATA 	Mouse: Left button down, pos=(990,209)
+677.2543 	EXP 	text1: autoDraw = False
+677.2543 	EXP 	textbox: autoDraw = False
+677.2546 	EXP 	Intentional Binding task: status = STOPPED
+677.3123 	INFO 	saved data to 'C:\\Users\\Aanch\\Downloads\\PSY310_Submission\\7_Intentional_Binding\\Experiment\\data\\536753_Intentional Binding task_2026-11-27_20h08.41.277.csv'
+677.3180 	INFO 	saved data to C:\Users\Aanch\Downloads\PSY310_Submission\7_Intentional_Binding\Experiment\data\536753_Intentional Binding task_2026-11-27_20h08.41.277.psydat
+678.3750 	INFO 	Stopping keyboard key buffers.

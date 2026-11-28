@@ -1,0 +1,265 @@
+7.3224 	INFO 	Loaded monitor calibration from ['2026_10_02 19:59']
+7.4711 	WARNING 	User requested fullscreen with size [1024  768], but screen is actually [1920, 1080]. Using actual size
+7.8686 	INFO 	Using renderer 'Intel(R) Iris(R) Xe Graphics' for graphics
+7.8687 	INFO 	OpenGL version supported by driver is 4..
+7.9586 	EXP 	Created window1 = Window(allowGUI=True, allowStencil=True, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x00000186F6A7F690>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x00000186F6A7E750>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=True, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x00000186F6B67A90>, multiSample=False, name='window1', numSamples=2, pos=[np.float64(0.0), np.float64(0.0)], screen=0, size=array([1920, 1080]), stencilBits=8, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+7.9587 	EXP 	window1: backgroundImage = ''
+7.9587 	EXP 	window1: backgroundFit = 'none'
+8.4493 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+8.4494 	EXP 	window1: recordFrameIntervals = False
+8.5989 	EXP 	window1: recordFrameIntervals = True
+8.7870 	WARNING 	t of last frame was 38.20ms (=1/26)
+10.2673 	EXP 	window1: recordFrameIntervals = False
+10.2676 	EXP 	Screen (0) actual frame rate measured at 59.79Hz
+10.5919 	INFO 	keyboard.Keyboard is using ptb backend.
+10.5920 	EXP 	Intentional Binding task: status = STARTED
+10.5981 	EXP 	Created fixation = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=0.0, draggable=False, fillColor=array([1, 1, 1]), fillColorSpace='rgb', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1, 1, 1]), lineWidth=1.0, name='fixation', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.2, 0.2]), units='height', vertices=ndarray(...), win=Window(...), windingRule=None)
+10.6001 	EXP 	Created polygon = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='named', contrast=None, depth=-1.0, draggable=False, fillColor='blueviolet', fillColorSpace='named', fillRGB=array([ 0.08235294, -0.6627451 ,  0.77254902]), interpolate=True, lineColor='white', lineColorSpace='named', lineRGB=array([1, 1, 1]), lineWidth=1.0, name='polygon', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.2, 0.2]), units='height', vertices=ndarray(...), win=Window(...), windingRule=None)
+10.8395 	INFO 	Loaded SoundDevice with PortAudio V19.7.0-devel, revision unknown
+10.8433 	WARNING 	No default speaker specified in Preferences / Hardware, using first speaker found: Microsoft Sound Mapper - Output
+10.8433 	EXP 	sound_1: sampleRate = 44100
+10.8434 	EXP 	sound_1: channels = 2
+11.5627 	EXP 	Sound sound_1 set volume 1.000
+11.6394 	EXP 	Created text1 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.05), italic=False, languageStyle='LTR', name='text1', opacity=1, ori=0.0, pos=array([0. , 0.3]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+0.0070 	EXP 	textbox: autoLog = True
+0.0244 	EXP 	Imported Intentional Binding.csv as conditions, 12 conditions, 3 params
+0.0251 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'delay': np.float64(0.4), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+0.0292 	EXP 	fixation: autoDraw = True
+1.0150 	INFO 	Keyboard events cleared
+1.0149 	EXP 	polygon: autoDraw = True
+1.0315 	EXP 	fixation: autoDraw = False
+70.6836 	EXP 	Device response: <KeyPress from None: t=70.66084000002593, value=space, duration=None>
+70.6860 	DATA 	Keypress: space
+70.6911 	EXP 	fixation: autoDraw = False
+70.6911 	EXP 	polygon: autoDraw = False
+70.8580 	EXP 	Device response: <KeyPress from None: t=70.66084000002593, value=space, duration=0.19491029996424913>
+71.3915 	EXP 	text1: autoDraw = True
+71.3915 	EXP 	textbox: autoDraw = True
+73.4936 	DATA 	Keypress: 2
+73.5090 	EXP 	Device response: <KeyPress from None: t=73.48269660002552, value=2, duration=None>
+73.5928 	EXP 	Device response: <KeyPress from None: t=73.48269660002552, value=2, duration=0.10863369994331151>
+75.0986 	DATA 	Mouse: Left button down, pos=(869,200)
+75.1106 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'delay': np.float64(0.7), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+75.1262 	EXP 	text1: autoDraw = False
+75.1262 	EXP 	textbox: autoDraw = False
+75.1262 	EXP 	fixation: autoDraw = True
+75.2652 	DATA 	Mouse:  Left button up, pos=(869,200)
+76.1113 	INFO 	Keyboard events cleared
+76.1106 	EXP 	polygon: autoDraw = True
+76.1270 	EXP 	fixation: autoDraw = False
+77.1105 	EXP 	Device response: <KeyPress from None: t=77.10698300006334, value=space, duration=None>
+77.1118 	DATA 	Keypress: space
+77.1268 	EXP 	fixation: autoDraw = False
+77.1268 	EXP 	polygon: autoDraw = False
+77.2605 	EXP 	Device response: <KeyPress from None: t=77.10698300006334, value=space, duration=0.14879479992669076>
+78.1112 	EXP 	text1: autoDraw = True
+78.1112 	EXP 	textbox: autoDraw = True
+79.3783 	DATA 	Keypress: 5
+79.3835 	EXP 	Device response: <KeyPress from None: t=79.37716719997115, value=5, duration=None>
+79.5120 	EXP 	Device response: <KeyPress from None: t=79.37716719997115, value=5, duration=0.1245682000881061>
+79.7627 	DATA 	Mouse: Left button down, pos=(869,200)
+79.7634 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'delay': np.float64(0.1), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+79.7783 	EXP 	text1: autoDraw = False
+79.7783 	EXP 	textbox: autoDraw = False
+79.7783 	EXP 	fixation: autoDraw = True
+79.8965 	DATA 	Mouse:  Left button up, pos=(869,200)
+80.7789 	INFO 	Keyboard events cleared
+80.7788 	EXP 	fixation: autoDraw = False
+80.7788 	EXP 	polygon: autoDraw = True
+82.3127 	EXP 	Device response: <KeyPress from None: t=82.30950950004626, value=space, duration=None>
+82.3142 	DATA 	Keypress: space
+82.3287 	EXP 	fixation: autoDraw = False
+82.3287 	EXP 	polygon: autoDraw = False
+82.4623 	EXP 	Device response: <KeyPress from None: t=82.30950950004626, value=space, duration=0.1521229000063613>
+82.7124 	EXP 	text1: autoDraw = True
+82.7124 	EXP 	textbox: autoDraw = True
+84.4197 	DATA 	Keypress: 3
+84.4315 	EXP 	Device response: <KeyPress from None: t=84.4172372999601, value=3, duration=None>
+84.5326 	EXP 	Device response: <KeyPress from None: t=84.4172372999601, value=3, duration=0.11319900001399219>
+84.9315 	DATA 	Mouse: Left button down, pos=(872,206)
+84.9321 	EXP 	New trial (rep=0, index=3): <Trial 3 (3 in rep 0) data={'delay': np.float64(0.1), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 3, 'thisTrialN': 3, 'thisRepN': 0}>
+84.9467 	EXP 	text1: autoDraw = False
+84.9467 	EXP 	textbox: autoDraw = False
+84.9467 	EXP 	fixation: autoDraw = True
+85.0824 	DATA 	Mouse:  Left button up, pos=(872,206)
+85.9478 	INFO 	Keyboard events cleared
+85.9476 	EXP 	fixation: autoDraw = False
+85.9476 	EXP 	polygon: autoDraw = True
+87.1309 	EXP 	Device response: <KeyPress from None: t=87.1254903000081, value=space, duration=None>
+87.1321 	DATA 	Keypress: space
+87.1472 	EXP 	fixation: autoDraw = False
+87.1472 	EXP 	polygon: autoDraw = False
+87.3144 	EXP 	Device response: <KeyPress from None: t=87.1254903000081, value=space, duration=0.18389560002833605>
+87.5311 	EXP 	text1: autoDraw = True
+87.5311 	EXP 	textbox: autoDraw = True
+88.9555 	DATA 	Keypress: 4
+88.9666 	EXP 	Device response: <KeyPress from None: t=88.95495719998144, value=4, duration=None>
+89.1000 	EXP 	Device response: <KeyPress from None: t=88.95495719998144, value=4, duration=0.1405209000222385>
+89.3329 	DATA 	Mouse: Left button down, pos=(870,206)
+89.3338 	EXP 	New trial (rep=0, index=4): <Trial 4 (4 in rep 0) data={'delay': np.float64(0.1), 'freq': np.int64(400), 'condition': 'unexp', 'thisN': 4, 'thisTrialN': 4, 'thisRepN': 0}>
+89.3482 	EXP 	text1: autoDraw = False
+89.3482 	EXP 	textbox: autoDraw = False
+89.3482 	EXP 	fixation: autoDraw = True
+89.4999 	DATA 	Mouse:  Left button up, pos=(870,206)
+90.3490 	INFO 	Keyboard events cleared
+90.3488 	EXP 	fixation: autoDraw = False
+90.3488 	EXP 	polygon: autoDraw = True
+91.5665 	EXP 	Device response: <KeyPress from None: t=91.56602430006023, value=space, duration=None>
+91.5684 	DATA 	Keypress: space
+91.5838 	EXP 	fixation: autoDraw = False
+91.5838 	EXP 	polygon: autoDraw = False
+91.7001 	EXP 	Device response: <KeyPress from None: t=91.56602430006023, value=space, duration=0.12824929994530976>
+91.9660 	EXP 	text1: autoDraw = True
+91.9660 	EXP 	textbox: autoDraw = True
+94.0260 	DATA 	Keypress: 5
+94.0340 	EXP 	Device response: <KeyPress from None: t=94.02534369996283, value=5, duration=None>
+94.1676 	EXP 	Device response: <KeyPress from None: t=94.02534369996283, value=5, duration=0.13035330001730472>
+94.5842 	DATA 	Mouse: Left button down, pos=(870,206)
+94.5849 	EXP 	New trial (rep=0, index=5): <Trial 5 (5 in rep 0) data={'delay': np.float64(0.7), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 5, 'thisTrialN': 5, 'thisRepN': 0}>
+94.6004 	EXP 	text1: autoDraw = False
+94.6004 	EXP 	textbox: autoDraw = False
+94.6004 	EXP 	fixation: autoDraw = True
+94.7353 	DATA 	Mouse:  Left button up, pos=(870,206)
+95.6014 	INFO 	Keyboard events cleared
+95.6012 	EXP 	fixation: autoDraw = False
+95.6012 	EXP 	polygon: autoDraw = True
+96.5020 	EXP 	Device response: <KeyPress from None: t=96.50061460002325, value=space, duration=None>
+96.5042 	DATA 	Keypress: space
+96.5177 	EXP 	fixation: autoDraw = False
+96.5177 	EXP 	polygon: autoDraw = False
+96.6846 	EXP 	Device response: <KeyPress from None: t=96.50061460002325, value=space, duration=0.17468119994737208>
+97.2184 	EXP 	text1: autoDraw = True
+97.2184 	EXP 	textbox: autoDraw = True
+102.4148 	DATA 	Keypress: 9
+102.4281 	EXP 	Device response: <KeyPress from None: t=102.41348630003631, value=9, duration=None>
+102.5536 	EXP 	Device response: <KeyPress from None: t=102.41348630003631, value=9, duration=0.12899160000961274>
+102.6721 	DATA 	Keypress: 9
+102.6744 	EXP 	Device response: <KeyPress from None: t=102.6619328999659, value=9, duration=None>
+102.8043 	EXP 	Device response: <KeyPress from None: t=102.6619328999659, value=9, duration=0.1269193000625819>
+104.4714 	DATA 	Keypress: 9
+104.4740 	EXP 	Device response: <KeyPress from None: t=104.46566119999625, value=9, duration=None>
+104.6890 	EXP 	Device response: <KeyPress from None: t=104.46566119999625, value=9, duration=0.2121490000281483>
+104.8802 	DATA 	Mouse: Left button down, pos=(868,206)
+104.8884 	EXP 	New trial (rep=0, index=6): <Trial 6 (6 in rep 0) data={'delay': np.float64(0.1), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 6, 'thisTrialN': 6, 'thisRepN': 0}>
+104.9042 	EXP 	text1: autoDraw = False
+104.9042 	EXP 	textbox: autoDraw = False
+104.9042 	EXP 	fixation: autoDraw = True
+105.0748 	DATA 	Mouse:  Left button up, pos=(868,206)
+105.8879 	INFO 	Keyboard events cleared
+105.8877 	EXP 	polygon: autoDraw = True
+105.9042 	EXP 	fixation: autoDraw = False
+107.1553 	EXP 	Device response: <KeyPress from None: t=107.15361819998361, value=space, duration=None>
+107.1572 	DATA 	Keypress: space
+107.1717 	EXP 	fixation: autoDraw = False
+107.1717 	EXP 	polygon: autoDraw = False
+107.2553 	EXP 	text1: autoDraw = True
+107.2553 	EXP 	textbox: autoDraw = True
+107.3063 	EXP 	Device response: <KeyPress from None: t=107.15361819998361, value=space, duration=0.15188430005218834>
+111.1765 	DATA 	Keypress: 8
+111.1917 	EXP 	Device response: <KeyPress from None: t=111.17491169995628, value=8, duration=None>
+111.3074 	EXP 	Device response: <KeyPress from None: t=111.17491169995628, value=8, duration=0.11832700006198138>
+111.5141 	DATA 	Mouse: Left button down, pos=(866,206)
+111.5245 	EXP 	New trial (rep=0, index=7): <Trial 7 (7 in rep 0) data={'delay': np.float64(0.4), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 7, 'thisTrialN': 7, 'thisRepN': 0}>
+111.5402 	EXP 	text1: autoDraw = False
+111.5402 	EXP 	textbox: autoDraw = False
+111.5402 	EXP 	fixation: autoDraw = True
+111.7100 	DATA 	Mouse:  Left button up, pos=(866,206)
+112.5241 	INFO 	Keyboard events cleared
+112.5239 	EXP 	polygon: autoDraw = True
+112.5403 	EXP 	fixation: autoDraw = False
+113.7743 	EXP 	Device response: <KeyPress from None: t=113.76340070005972, value=7, duration=None>
+113.7750 	DATA 	Keypress: 7
+113.9246 	EXP 	Device response: <KeyPress from None: t=113.76340070005972, value=7, duration=0.1444095999468118>
+114.9586 	EXP 	Device response: <KeyPress from None: t=114.95005710003898, value=space, duration=None>
+114.9611 	DATA 	Keypress: space
+114.9749 	EXP 	fixation: autoDraw = False
+114.9749 	EXP 	polygon: autoDraw = False
+115.1581 	EXP 	Device response: <KeyPress from None: t=114.95005710003898, value=space, duration=0.19955499994102865>
+115.3582 	EXP 	text1: autoDraw = True
+115.3582 	EXP 	textbox: autoDraw = True
+116.6624 	DATA 	Keypress: 7
+116.6756 	EXP 	Device response: <KeyPress from None: t=116.66128860006575, value=7, duration=None>
+116.7937 	EXP 	Device response: <KeyPress from None: t=116.66128860006575, value=7, duration=0.12447469995822757>
+117.1182 	DATA 	Mouse: Left button down, pos=(862,204)
+117.1268 	EXP 	New trial (rep=0, index=8): <Trial 8 (8 in rep 0) data={'delay': np.float64(0.7), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 8, 'thisTrialN': 8, 'thisRepN': 0}>
+117.1421 	EXP 	text1: autoDraw = False
+117.1421 	EXP 	textbox: autoDraw = False
+117.1421 	EXP 	fixation: autoDraw = True
+117.2621 	DATA 	Mouse:  Left button up, pos=(865,201)
+118.1427 	INFO 	Keyboard events cleared
+118.1425 	EXP 	fixation: autoDraw = False
+118.1425 	EXP 	polygon: autoDraw = True
+119.0264 	EXP 	Device response: <KeyPress from None: t=119.02109209995251, value=space, duration=None>
+119.0275 	DATA 	Keypress: space
+119.0427 	EXP 	fixation: autoDraw = False
+119.0427 	EXP 	polygon: autoDraw = False
+119.1934 	EXP 	Device response: <KeyPress from None: t=119.02109209995251, value=space, duration=0.16872710001189262>
+119.7267 	EXP 	text1: autoDraw = True
+119.7267 	EXP 	textbox: autoDraw = True
+121.0121 	DATA 	Keypress: 5
+121.0148 	EXP 	Device response: <KeyPress from None: t=121.00964840000961, value=5, duration=None>
+121.1791 	EXP 	Device response: <KeyPress from None: t=121.00964840000961, value=5, duration=0.1638393000466749>
+121.7846 	DATA 	Mouse: Left button down, pos=(861,199)
+121.7950 	EXP 	New trial (rep=0, index=9): <Trial 9 (9 in rep 0) data={'delay': np.float64(0.4), 'freq': np.int64(400), 'condition': 'unexp', 'thisN': 9, 'thisTrialN': 9, 'thisRepN': 0}>
+121.8103 	EXP 	text1: autoDraw = False
+121.8103 	EXP 	textbox: autoDraw = False
+121.8103 	EXP 	fixation: autoDraw = True
+121.9465 	DATA 	Mouse:  Left button up, pos=(861,199)
+122.7947 	INFO 	Keyboard events cleared
+122.7946 	EXP 	polygon: autoDraw = True
+122.8114 	EXP 	fixation: autoDraw = False
+124.8456 	EXP 	Device response: <KeyPress from None: t=124.83922520000488, value=space, duration=None>
+124.8467 	DATA 	Keypress: space
+124.8617 	EXP 	fixation: autoDraw = False
+124.8617 	EXP 	polygon: autoDraw = False
+125.0460 	EXP 	Device response: <KeyPress from None: t=124.83922520000488, value=space, duration=0.1964470000239089>
+125.2458 	EXP 	text1: autoDraw = True
+125.2458 	EXP 	textbox: autoDraw = True
+125.9805 	DATA 	Mouse: Left button down, pos=(860,199)
+125.9813 	EXP 	New trial (rep=0, index=10): <Trial 10 (10 in rep 0) data={'delay': np.float64(0.7), 'freq': np.int64(400), 'condition': 'unexp', 'thisN': 10, 'thisTrialN': 10, 'thisRepN': 0}>
+125.9958 	EXP 	text1: autoDraw = False
+125.9958 	EXP 	textbox: autoDraw = False
+125.9958 	EXP 	fixation: autoDraw = True
+126.1640 	DATA 	Mouse:  Left button up, pos=(860,199)
+126.7295 	EXP 	Device response: <KeyPress from None: t=126.72498489997815, value=5, duration=None>
+126.7304 	DATA 	Keypress: 5
+126.8960 	EXP 	Device response: <KeyPress from None: t=126.72498489997815, value=5, duration=0.16028100007679313>
+126.9959 	INFO 	Keyboard events cleared
+126.9958 	EXP 	fixation: autoDraw = False
+126.9958 	EXP 	polygon: autoDraw = True
+128.9301 	EXP 	Device response: <KeyPress from None: t=128.9248615000397, value=space, duration=None>
+128.9312 	DATA 	Keypress: space
+128.9465 	EXP 	fixation: autoDraw = False
+128.9465 	EXP 	polygon: autoDraw = False
+129.0638 	EXP 	Device response: <KeyPress from None: t=128.9248615000397, value=space, duration=0.13241949991788715>
+129.6304 	EXP 	text1: autoDraw = True
+129.6304 	EXP 	textbox: autoDraw = True
+130.5487 	DATA 	Keypress: 6
+130.5604 	EXP 	Device response: <KeyPress from None: t=130.5435099999886, value=6, duration=None>
+130.7142 	EXP 	Device response: <KeyPress from None: t=130.5435099999886, value=6, duration=0.15991110005415976>
+130.9656 	DATA 	Mouse: Left button down, pos=(853,203)
+130.9669 	EXP 	New trial (rep=0, index=11): <Trial 11 (11 in rep 0) data={'delay': np.float64(0.4), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 11, 'thisTrialN': 11, 'thisRepN': 0}>
+130.9809 	EXP 	text1: autoDraw = False
+130.9809 	EXP 	textbox: autoDraw = False
+130.9809 	EXP 	fixation: autoDraw = True
+131.1325 	DATA 	Mouse:  Left button up, pos=(853,203)
+131.9812 	INFO 	Keyboard events cleared
+131.9811 	EXP 	fixation: autoDraw = False
+131.9811 	EXP 	polygon: autoDraw = True
+132.3151 	EXP 	Device response: <KeyPress from None: t=132.30550580006093, value=space, duration=None>
+132.3171 	DATA 	Keypress: space
+132.3312 	EXP 	fixation: autoDraw = False
+132.3312 	EXP 	polygon: autoDraw = False
+132.4818 	EXP 	Device response: <KeyPress from None: t=132.30550580006093, value=space, duration=0.17230320000089705>
+132.7150 	EXP 	text1: autoDraw = True
+132.7150 	EXP 	textbox: autoDraw = True
+133.3603 	DATA 	Keypress: escape
+133.3675 	EXP 	Device response: <KeyPress from None: t=133.35896199999843, value=escape, duration=None>
+133.5321 	EXP 	Device response: <KeyPress from None: t=133.35896199999843, value=escape, duration=0.16042349999770522>
+133.5322 	EXP 	Intentional Binding task: status = STOPPED
+133.5483 	EXP 	text1: autoDraw = False
+133.5483 	EXP 	textbox: autoDraw = False
+133.5485 	EXP 	Intentional Binding task: status = STOPPED
+133.5988 	INFO 	saved data to 'C:\\Users\\Aanch\\Downloads\\PSY310_Submission\\7_Intentional_Binding\\Experiment\\data\\772704_Intentional Binding task_2026-11-27_19h40.27.110.csv'
+133.6013 	INFO 	saved data to C:\Users\Aanch\Downloads\PSY310_Submission\7_Intentional_Binding\Experiment\data\772704_Intentional Binding task_2026-11-27_19h40.27.110.psydat
+134.5741 	INFO 	Stopping keyboard key buffers.

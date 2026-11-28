@@ -1,0 +1,77 @@
+9.2791 	INFO 	Loaded monitor calibration from ['2026_10_02 19:59']
+9.4116 	WARNING 	User requested fullscreen with size [1024  768], but screen is actually [1920, 1080]. Using actual size
+9.9687 	INFO 	Using renderer 'Intel(R) Iris(R) Xe Graphics' for graphics
+9.9687 	INFO 	OpenGL version supported by driver is 4..
+10.1002 	EXP 	Created window1 = Window(allowGUI=False, allowStencil=True, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000027429DAF6D0>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000027429DAECD0>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=True, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x0000027429E97A90>, multiSample=False, name='window1', numSamples=2, pos=[np.float64(0.0), np.float64(0.0)], screen=0, size=array([1920, 1080]), stencilBits=8, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+10.1004 	EXP 	window1: backgroundImage = ''
+10.1004 	EXP 	window1: backgroundFit = 'none'
+10.5947 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+10.5947 	EXP 	window1: recordFrameIntervals = False
+10.7700 	EXP 	window1: recordFrameIntervals = True
+12.4373 	EXP 	window1: recordFrameIntervals = False
+12.4374 	EXP 	Screen (0) actual frame rate measured at 59.91Hz
+12.7187 	INFO 	keyboard.Keyboard is using ptb backend.
+12.7188 	EXP 	Intentional Binding task: status = STARTED
+12.7266 	EXP 	Created fixation = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=0.0, draggable=False, fillColor=array([1, 1, 1]), fillColorSpace='rgb', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1, 1, 1]), lineWidth=1.0, name='fixation', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.2, 0.2]), units='height', vertices=ndarray(...), win=Window(...), windingRule=None)
+12.7298 	EXP 	Created polygon = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='named', contrast=None, depth=-1.0, draggable=False, fillColor='blueviolet', fillColorSpace='named', fillRGB=array([ 0.08235294, -0.6627451 ,  0.77254902]), interpolate=True, lineColor='white', lineColorSpace='named', lineRGB=array([1, 1, 1]), lineWidth=1.0, name='polygon', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.2, 0.2]), units='height', vertices=ndarray(...), win=Window(...), windingRule=None)
+13.0501 	INFO 	Loaded SoundDevice with PortAudio V19.7.0-devel, revision unknown
+13.0582 	WARNING 	No default speaker specified in Preferences / Hardware, using first speaker found: Microsoft Sound Mapper - Output
+13.0583 	EXP 	sound_1: sampleRate = 44100
+13.0583 	EXP 	sound_1: channels = 2
+13.8214 	EXP 	Sound sound_1 set volume 1.000
+13.9461 	EXP 	Created text1 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.05), italic=False, languageStyle='LTR', name='text1', opacity=1, ori=0.0, pos=array([0. , 0.3]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+0.0078 	EXP 	textbox: autoLog = True
+0.0249 	EXP 	Imported Intentional Binding.csv as conditions, 12 conditions, 3 params
+0.0263 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'delay': np.float64(0.7), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+0.0307 	EXP 	fixation: autoDraw = True
+1.0097 	INFO 	Keyboard events cleared
+1.0095 	EXP 	polygon: autoDraw = True
+1.0425 	EXP 	fixation: autoDraw = False
+5.8444 	WARNING 	Keypress was given unknown key code (176)
+5.8571 	EXP 	Device response: <KeyPress from None: t=5.829161599976942, value=unknown, duration=None>
+6.5986 	EXP 	Device response: <KeyPress from None: t=5.829161599976942, value=unknown, duration=0.7650136000011116>
+9.4458 	EXP 	Device response: <KeyPress from None: t=9.438743200036697, value=space, duration=None>
+9.4458 	EXP 	Device response: <KeyPress from None: t=9.438743200036697, value=space, duration=0.0025125000393018126>
+9.4466 	DATA 	Keypress: space
+10.6134 	EXP 	Device response: <KeyPress from None: t=10.608529700082727, value=space, duration=None>
+10.6153 	DATA 	Keypress: space
+10.6298 	EXP 	fixation: autoDraw = False
+10.6298 	EXP 	polygon: autoDraw = False
+10.7304 	EXP 	Device response: <KeyPress from None: t=10.608529700082727, value=space, duration=0.11610889993607998>
+11.6186 	EXP 	text1: autoDraw = True
+11.6186 	EXP 	textbox: autoDraw = True
+17.5325 	DATA 	Keypress: 3
+17.5374 	EXP 	Device response: <KeyPress from None: t=17.524037200026214, value=3, duration=None>
+17.6492 	EXP 	Device response: <KeyPress from None: t=17.524037200026214, value=3, duration=0.11248180002439767>
+21.1015 	DATA 	Keypress: space
+21.1040 	EXP 	Device response: <KeyPress from None: t=21.09909440006595, value=space, duration=None>
+21.2516 	EXP 	Device response: <KeyPress from None: t=21.09909440006595, value=space, duration=0.14784979994874448>
+22.7181 	DATA 	Keypress: backspace
+22.7205 	EXP 	Device response: <KeyPress from None: t=22.715482900035568, value=backspace, duration=None>
+22.9013 	EXP 	Device response: <KeyPress from None: t=22.715482900035568, value=backspace, duration=0.17544559994712472>
+27.9698 	DATA 	Keypress: return
+27.9720 	EXP 	Device response: <KeyPress from None: t=27.964299299987033, value=return, duration=None>
+28.1030 	EXP 	Device response: <KeyPress from None: t=27.964299299987033, value=return, duration=0.12415250006597489>
+29.1715 	DATA 	Keypress: backspace
+29.1748 	EXP 	Device response: <KeyPress from None: t=29.16450130008161, value=backspace, duration=None>
+29.3542 	EXP 	Device response: <KeyPress from None: t=29.16450130008161, value=backspace, duration=0.18596339994110167>
+32.4742 	DATA 	Mouse: Left button down, pos=(466,202)
+32.5729 	DATA 	Mouse:  Left button up, pos=(466,202)
+32.6750 	DATA 	Mouse: Left button down, pos=(466,202)
+32.8072 	DATA 	Mouse:  Left button up, pos=(472,201)
+32.9243 	DATA 	Mouse: Left button down, pos=(473,201)
+33.0647 	DATA 	Mouse:  Left button up, pos=(476,200)
+33.1623 	DATA 	Mouse: Left button down, pos=(476,200)
+33.3251 	DATA 	Mouse:  Left button up, pos=(476,200)
+33.4176 	DATA 	Mouse: Left button down, pos=(476,200)
+33.5736 	DATA 	Mouse:  Left button up, pos=(476,200)
+40.1303 	DATA 	Keypress: escape
+40.1420 	EXP 	Device response: <KeyPress from None: t=40.128976100008, value=escape, duration=None>
+40.3252 	EXP 	Device response: <KeyPress from None: t=40.128976100008, value=escape, duration=0.1956796000013128>
+40.3253 	EXP 	Intentional Binding task: status = STOPPED
+40.3404 	EXP 	text1: autoDraw = False
+40.3404 	EXP 	textbox: autoDraw = False
+40.3406 	EXP 	Intentional Binding task: status = STOPPED
+40.3445 	INFO 	saved data to 'C:\\Users\\Aanch\\Downloads\\PSY310_Submission\\7_Intentional_Binding\\Experiment\\data\\865352_Intentional Binding task_2026-11-27_19h29.06.820.csv'
+40.3470 	INFO 	saved data to C:\Users\Aanch\Downloads\PSY310_Submission\7_Intentional_Binding\Experiment\data\865352_Intentional Binding task_2026-11-27_19h29.06.820.psydat
+41.2377 	INFO 	Stopping keyboard key buffers.

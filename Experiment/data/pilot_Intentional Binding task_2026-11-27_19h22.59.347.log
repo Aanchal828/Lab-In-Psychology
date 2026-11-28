@@ -1,0 +1,178 @@
+9.4493 	DEBUG 	Fullscreen settings ignored as running in pilot mode.
+9.4519 	INFO 	Loaded monitor calibration from ['2026_10_02 19:59']
+9.7794 	INFO 	Using renderer 'Intel(R) Iris(R) Xe Graphics' for graphics
+9.7794 	INFO 	OpenGL version supported by driver is 4..
+9.8350 	EXP 	Created window1 = Window(allowGUI=False, allowStencil=True, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x00000234C133B150>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x00000234CA24BD50>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=False, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x00000234CA337B50>, multiSample=False, name='window1', numSamples=2, pos=[np.float64(560.0), np.float64(240.0)], screen=0, size=array([800, 600]), stencilBits=8, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+9.8351 	EXP 	window1: backgroundImage = ''
+9.8351 	EXP 	window1: backgroundFit = 'none'
+9.8622 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.8772 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.8916 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.9062 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.9188 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.9331 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.9464 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.9602 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.9729 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.9855 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+10.0008 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+10.0150 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+10.0303 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+10.0428 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+10.0536 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+10.0662 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+10.0805 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+10.0974 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+10.1155 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+10.1383 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+10.1542 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+10.1553 	DEBUG 	Uploading Texture Font fontname to graphics card
+10.1688 	DEBUG 	Upload of Texture Font fontname complete
+10.1922 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+10.2144 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+10.2386 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+10.2391 	DEBUG 	Uploading Texture Font fontname to graphics card
+10.2617 	DEBUG 	Upload of Texture Font fontname complete
+10.2637 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+10.2637 	EXP 	window1: recordFrameIntervals = False
+10.4432 	EXP 	window1: recordFrameIntervals = True
+12.1091 	EXP 	window1: recordFrameIntervals = False
+12.1091 	EXP 	Screen (0) actual frame rate measured at 60.32Hz
+12.1480 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+12.1684 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+12.1856 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+12.2064 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+12.2284 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+12.2507 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+12.2712 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+12.2821 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+12.2923 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+12.3019 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+12.3022 	DEBUG 	Uploading Texture Font fontname to graphics card
+12.3027 	DEBUG 	Upload of Texture Font fontname complete
+12.5418 	INFO 	keyboard.Keyboard is using ptb backend.
+12.5419 	EXP 	Intentional Binding task: status = STARTED
+12.5482 	EXP 	Created fixation = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=0.0, draggable=False, fillColor=array([1, 1, 1]), fillColorSpace='rgb', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1, 1, 1]), lineWidth=1.0, name='fixation', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.2, 0.2]), units='height', vertices=ndarray(...), win=Window(...), windingRule=None)
+12.5523 	EXP 	Created polygon = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='named', contrast=None, depth=-1.0, draggable=False, fillColor='blueviolet', fillColorSpace='named', fillRGB=array([ 0.08235294, -0.6627451 ,  0.77254902]), interpolate=True, lineColor='white', lineColorSpace='named', lineRGB=array([1, 1, 1]), lineWidth=1.0, name='polygon', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.2, 0.2]), units='height', vertices=ndarray(...), win=Window(...), windingRule=None)
+12.9818 	INFO 	Loaded SoundDevice with PortAudio V19.7.0-devel, revision unknown
+12.9896 	WARNING 	No default speaker specified in Preferences / Hardware, using first speaker found: Microsoft Sound Mapper - Output
+12.9897 	EXP 	sound_1: sampleRate = 44100
+12.9897 	EXP 	sound_1: channels = 2
+13.6119 	EXP 	Sound sound_1 set volume 1.000
+13.6887 	EXP 	Created text1 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.05), italic=False, languageStyle='LTR', name='text1', opacity=1, ori=0.0, pos=array([0. , 0.3]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+13.6985 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+13.6995 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+13.7004 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+13.7010 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+13.7013 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+13.7016 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+13.7022 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+13.7028 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+13.7031 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+13.7034 	DEBUG 	Uploading Texture Font fontname to graphics card
+13.7056 	DEBUG 	Upload of Texture Font fontname complete
+13.7128 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+13.7135 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+13.7145 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+13.7156 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+13.7163 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+13.7169 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+13.7173 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+13.7177 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+13.7180 	DEBUG 	Uploading Texture Font fontname to graphics card
+13.7202 	DEBUG 	Upload of Texture Font fontname complete
+13.7302 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+13.7317 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+13.7329 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+13.7338 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+13.7351 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+13.7358 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+13.7363 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+13.7367 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+13.7370 	DEBUG 	Uploading Texture Font fontname to graphics card
+13.7470 	DEBUG 	Upload of Texture Font fontname complete
+0.0136 	EXP 	textbox: autoLog = True
+0.0318 	DEBUG 	Read csv file with pandas: Intentional Binding.csv
+0.0334 	DEBUG 	Clearing unnamed columns from Intentional Binding.csv
+0.0339 	EXP 	Imported Intentional Binding.csv as conditions, 12 conditions, 3 params
+0.0357 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'delay': np.float64(0.4), 'freq': np.int64(1000), 'condition': 'exp', 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+0.0430 	EXP 	fixation: autoDraw = True
+1.0121 	INFO 	Keyboard events cleared
+1.0120 	EXP 	polygon: autoDraw = True
+1.0469 	EXP 	fixation: autoDraw = False
+9.0206 	EXP 	Device response: <KeyPress from None: t=8.889450500020757, value=lshift, duration=None>
+9.0207 	EXP 	Device response: <KeyPress from None: t=8.889450500020757, value=lshift, duration=0.016030000057071447>
+9.4538 	WARNING 	Keypress was given unknown key code (176)
+9.4539 	EXP 	Device response: <KeyPress from None: t=9.439097200054675, value=unknown, duration=None>
+9.7663 	EXP 	Device response: <KeyPress from None: t=9.439097200054675, value=unknown, duration=0.3151962000411004>
+11.0869 	EXP 	Device response: <KeyPress from None: t=11.074435100075789, value=space, duration=None>
+11.0887 	DATA 	Keypress: space
+11.0984 	EXP 	fixation: autoDraw = False
+11.0984 	EXP 	polygon: autoDraw = False
+11.2702 	EXP 	Device response: <KeyPress from None: t=11.074435100075789, value=space, duration=0.1796976999612525>
+11.8139 	EXP 	text1: autoDraw = True
+11.8139 	EXP 	textbox: autoDraw = True
+22.6114 	DATA 	Keypress: 1
+22.6156 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+22.6160 	DEBUG 	Uploading Texture Font fontname to graphics card
+22.6205 	DEBUG 	Upload of Texture Font fontname complete
+22.6428 	EXP 	Device response: <KeyPress from None: t=22.60995080007706, value=1, duration=None>
+22.8068 	EXP 	Device response: <KeyPress from None: t=22.60995080007706, value=1, duration=0.18876179994549602>
+24.7626 	DATA 	Keypress: space
+24.7753 	EXP 	Device response: <KeyPress from None: t=24.76210000005085, value=space, duration=None>
+24.8759 	EXP 	Device response: <KeyPress from None: t=24.76210000005085, value=space, duration=0.1000245000468567>
+28.7499 	DATA 	Mouse: Left button down, pos=(421,134)
+28.8116 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'delay': np.float64(0.4), 'freq': np.int64(400), 'condition': 'unexp', 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+28.8227 	EXP 	text1: autoDraw = False
+28.8227 	EXP 	textbox: autoDraw = False
+28.8227 	EXP 	fixation: autoDraw = True
+28.8779 	DATA 	Mouse:  Left button up, pos=(421,134)
+29.8217 	INFO 	Keyboard events cleared
+29.8215 	EXP 	polygon: autoDraw = True
+29.8383 	EXP 	fixation: autoDraw = False
+35.4092 	EXP 	Device response: <KeyPress from None: t=35.403801100095734, value=space, duration=None>
+35.4101 	DATA 	Keypress: space
+35.4242 	EXP 	fixation: autoDraw = False
+35.4242 	EXP 	polygon: autoDraw = False
+35.5628 	EXP 	Device response: <KeyPress from None: t=35.403801100095734, value=space, duration=0.1444418999599293>
+35.8245 	EXP 	text1: autoDraw = True
+35.8245 	EXP 	textbox: autoDraw = True
+47.1726 	DATA 	Keypress: 9
+47.1764 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+47.1770 	DEBUG 	Uploading Texture Font fontname to graphics card
+47.1813 	DEBUG 	Upload of Texture Font fontname complete
+47.2014 	EXP 	Device response: <KeyPress from None: t=47.17194250004832, value=9, duration=None>
+47.3150 	EXP 	Device response: <KeyPress from None: t=47.17194250004832, value=9, duration=0.13669379998464137>
+47.4136 	DATA 	Keypress: 9
+47.4148 	EXP 	Device response: <KeyPress from None: t=47.40761039999779, value=9, duration=None>
+47.5469 	EXP 	Device response: <KeyPress from None: t=47.40761039999779, value=9, duration=0.12392130005173385>
+47.5808 	DATA 	Keypress: 9
+47.5819 	EXP 	Device response: <KeyPress from None: t=47.57540020009037, value=9, duration=None>
+47.7336 	EXP 	Device response: <KeyPress from None: t=47.57540020009037, value=9, duration=0.1426289000082761>
+50.7327 	DATA 	Mouse: Left button down, pos=(421,134)
+50.7333 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'delay': np.float64(0.7), 'freq': np.int64(400), 'condition': 'unexp', 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+50.7468 	EXP 	text1: autoDraw = False
+50.7468 	EXP 	textbox: autoDraw = False
+50.7468 	EXP 	fixation: autoDraw = True
+50.8699 	DATA 	Mouse:  Left button up, pos=(421,134)
+51.7480 	INFO 	Keyboard events cleared
+51.7478 	EXP 	fixation: autoDraw = False
+51.7478 	EXP 	polygon: autoDraw = True
+76.9782 	EXP 	Device response: <KeyPress from None: t=76.97057590004988, value=space, duration=None>
+76.9800 	DATA 	Keypress: space
+76.9903 	EXP 	fixation: autoDraw = False
+76.9903 	EXP 	polygon: autoDraw = False
+77.1953 	EXP 	Device response: <KeyPress from None: t=76.97057590004988, value=space, duration=0.21181969996541739>
+77.6896 	EXP 	text1: autoDraw = True
+77.6896 	EXP 	textbox: autoDraw = True
+88.4484 	DATA 	Keypress: escape
+88.4495 	EXP 	Device response: <KeyPress from None: t=88.4480061000213, value=escape, duration=None>
+88.6152 	EXP 	Device response: <KeyPress from None: t=88.4480061000213, value=escape, duration=0.1602061000885442>
+88.6153 	EXP 	Intentional Binding task: status = STOPPED
+88.6283 	EXP 	text1: autoDraw = False
+88.6283 	EXP 	textbox: autoDraw = False
+88.6306 	EXP 	Intentional Binding task: status = STOPPED
+88.6367 	INFO 	saved data to 'C:\\Users\\Aanch\\Downloads\\PSY310_Submission\\7_Intentional_Binding\\Experiment\\data\\pilot_Intentional Binding task_2026-11-27_19h22.59.347.csv'
+88.6394 	INFO 	saved data to C:\Users\Aanch\Downloads\PSY310_Submission\7_Intentional_Binding\Experiment\data\pilot_Intentional Binding task_2026-11-27_19h22.59.347.psydat
+89.2014 	DEBUG 	Saving data for Intentional Binding task ExperimentHandler
+89.2084 	INFO 	Stopping keyboard key buffers.
